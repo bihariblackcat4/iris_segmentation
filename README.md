@@ -119,7 +119,10 @@ The repository includes sample segmentation collages demonstrating the output of
 Each result illustrates the detected iris and pupil boundaries and the segmentation output.
 
 These examples are intended to demonstrate the pipeline's behaviour across different eye images. They should not be interpreted as a complete quantitative performance evaluation.
-01786_Img_71_2_1_collage.png
+## Sample Segmentation Result
+
+![Iris and Pupil Segmentation](01786_Img_71_2_1_collage.png)
+
 ## Limitations
 
 - Segmentation performance may vary with illumination, reflections and image quality.
