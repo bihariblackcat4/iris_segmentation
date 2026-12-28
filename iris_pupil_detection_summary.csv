@@ -1,0 +1,789 @@
+Image,Pupil detected,Iris detected,Pupil centre,Pupil radius,Iris centroid,Mean iris radius,Visible iris pixels,Visibility ratio,Status,Segmentation category
+00000_Img_1_1_1.jpg,Yes,Yes,"(246.0, 160.0)",27.0,"(240.7, 172.7)",90.6,23634,0.91,Both boundaries detected,Successful segmentation
+00001_Img_1_1_2.jpg,Yes,Yes,"(244.0, 164.0)",28.0,"(238.6, 170.2)",95.2,26048,1.00,Both boundaries detected,Successful segmentation
+00003_Img_1_1_4.jpg,Yes,Yes,"(236.0, 156.0)",29.0,"(234.3, 160.7)",96.3,26537,1.00,Both boundaries detected,Successful segmentation
+00004_Img_1_1_5.jpg,Yes,Yes,"(236.0, 164.0)",28.0,"(234.1, 172.5)",95.2,26070,1.00,Both boundaries detected,Successful segmentation
+00005_Img_10_1_1.jpg,Yes,Yes,"(236.0, 160.0)",24.0,"(234.5, 163.0)",96.9,27721,1.00,Both boundaries detected,Successful segmentation
+00009_Img_10_1_5.jpg,Yes,Yes,"(230.0, 172.0)",27.0,"(227.1, 173.0)",96.8,27162,1.00,Both boundaries detected,Successful segmentation
+00010_Img_100_1_1.jpg,Yes,Yes,"(254.0, 156.0)",28.0,"(249.0, 162.7)",92.5,24452,1.00,Both boundaries detected,Successful segmentation
+00011_Img_100_1_2.jpg,Yes,Yes,"(258.0, 156.0)",28.0,"(254.2, 155.9)",96.0,26522,1.00,Both boundaries detected,Successful segmentation
+00015_Img_101_1_1.jpg,Yes,Yes,"(255.0, 173.0)",25.0,"(249.8, 181.1)",96.6,27354,1.00,Both boundaries detected,Successful segmentation
+00018_Img_101_1_4.jpg,Yes,Yes,"(254.0, 176.0)",26.0,"(247.9, 181.0)",97.3,27628,1.00,Both boundaries detected,Successful segmentation
+00020_Img_102_1_1.jpg,Yes,Yes,"(241.0, 165.0)",32.0,"(234.8, 168.7)",92.2,23517,1.00,Both boundaries detected,Successful segmentation
+00021_Img_102_1_2.jpg,Yes,Yes,"(248.0, 166.0)",30.0,"(242.6, 166.2)",97.4,26986,1.00,Both boundaries detected,Successful segmentation
+00022_Img_102_1_3.jpg,Yes,Yes,"(252.0, 164.0)",30.0,"(246.0, 163.9)",97.1,26792,1.00,Both boundaries detected,Successful segmentation
+00024_Img_102_1_5.jpg,Yes,Yes,"(251.0, 161.0)",29.0,"(244.9, 161.8)",94.6,25460,1.00,Both boundaries detected,Successful segmentation
+00025_Img_103_1_1.jpg,Yes,Yes,"(248.0, 168.0)",22.0,"(245.3, 167.9)",95.8,27324,1.00,Both boundaries detected,Successful segmentation
+00028_Img_103_1_4.jpg,Yes,Yes,"(246.0, 172.0)",24.0,"(244.2, 171.4)",95.3,26726,1.00,Both boundaries detected,Successful segmentation
+00030_Img_104_1_1.jpg,Yes,Yes,"(228.0, 160.0)",25.0,"(223.7, 162.6)",91.4,24319,1.00,Both boundaries detected,Successful segmentation
+00031_Img_104_1_2.jpg,Yes,Yes,"(220.0, 168.0)",27.0,"(216.0, 176.9)",89.5,22863,1.00,Both boundaries detected,Successful segmentation
+00032_Img_104_1_3.jpg,Yes,Yes,"(230.0, 178.0)",24.0,"(226.8, 186.4)",87.8,22386,1.00,Both boundaries detected,Successful segmentation
+00033_Img_104_1_4.jpg,Yes,Yes,"(226.0, 190.0)",18.0,"(225.2, 189.1)",91.3,25173,1.00,Both boundaries detected,Successful segmentation
+00034_Img_104_1_5.jpg,Yes,Yes,"(242.0, 174.0)",27.0,"(237.8, 182.0)",91.8,24160,1.00,Both boundaries detected,Successful segmentation
+00035_Img_105_1_1.jpg,Yes,Yes,"(256.0, 150.0)",27.0,"(252.7, 154.4)",96.7,27101,1.00,Both boundaries detected,Successful segmentation
+00040_Img_106_1_1.jpg,Yes,Yes,"(240.0, 160.0)",25.0,"(235.2, 167.7)",93.1,25370,1.00,Both boundaries detected,Successful segmentation
+00045_Img_107_1_1.jpg,Yes,Yes,"(242.0, 170.0)",23.0,"(242.8, 172.4)",94.5,26400,1.00,Both boundaries detected,Successful segmentation
+00047_Img_107_1_3.jpg,Yes,Yes,"(255.0, 171.0)",19.0,"(248.4, 170.3)",93.0,26062,1.00,Both boundaries detected,Successful segmentation
+00050_Img_108_1_1.jpg,Yes,Yes,"(232.0, 146.0)",26.0,"(224.7, 154.4)",90.0,23433,0.93,Both boundaries detected,Successful segmentation
+00051_Img_108_1_2.jpg,Yes,Yes,"(226.0, 132.0)",29.0,"(222.2, 133.3)",95.0,25725,1.00,Both boundaries detected,Successful segmentation
+00052_Img_108_1_3.jpg,Yes,Yes,"(225.0, 133.0)",27.0,"(219.6, 137.1)",92.3,24494,1.00,Both boundaries detected,Successful segmentation
+00053_Img_108_1_4.jpg,Yes,Yes,"(222.0, 124.0)",28.0,"(217.9, 125.2)",95.3,26098,1.00,Both boundaries detected,Successful segmentation
+00054_Img_108_1_5.jpg,Yes,Yes,"(216.0, 116.0)",28.0,"(212.7, 119.5)",94.6,25678,1.00,Both boundaries detected,Successful segmentation
+00055_Img_109_1_1.jpg,Yes,Yes,"(253.0, 157.0)",25.0,"(247.6, 157.3)",93.3,25395,1.00,Both boundaries detected,Successful segmentation
+00056_Img_109_1_2.jpg,Yes,Yes,"(237.0, 165.0)",29.0,"(229.4, 163.5)",93.2,24664,1.00,Both boundaries detected,Successful segmentation
+00059_Img_109_1_5.jpg,Yes,Yes,"(246.0, 166.0)",24.0,"(239.0, 167.4)",94.2,26096,1.00,Both boundaries detected,Successful segmentation
+00060_Img_11_1_1.jpg,Yes,Yes,"(242.0, 160.0)",32.0,"(239.4, 163.5)",99.5,27928,1.00,Both boundaries detected,Successful segmentation
+00063_Img_11_1_4.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00064_Img_11_1_5.jpg,Yes,Yes,"(236.0, 162.0)",32.0,"(233.6, 167.5)",99.7,28002,1.00,Both boundaries detected,Successful segmentation
+00065_Img_110_1_1.jpg,Yes,Yes,"(240.0, 154.0)",26.0,"(237.4, 160.5)",91.9,24401,1.00,Both boundaries detected,Successful segmentation
+00070_Img_111_1_1.jpg,Yes,Yes,"(188.0, 100.0)",22.0,"(187.9, 126.0)",70.4,14418,0.83,Partially occluded,Partially segmented (eyelid occluded)
+00071_Img_111_1_2.jpg,Yes,Yes,"(252.0, 174.0)",22.0,"(249.1, 180.8)",94.0,26233,1.00,Both boundaries detected,Successful segmentation
+00072_Img_111_1_3.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00073_Img_111_1_4.jpg,Yes,Yes,"(204.0, 80.0)",33.0,"(205.7, 108.4)",72.4,15146,0.82,Partially occluded,Partially segmented (eyelid occluded)
+00074_Img_111_1_5.jpg,Yes,Yes,"(248.0, 168.0)",23.0,"(245.1, 171.7)",96.2,27469,1.00,Uncertain detection,Uncertain segmentation
+00075_Img_112_1_1.jpg,Yes,Yes,"(266.0, 160.0)",23.0,"(262.3, 164.4)",88.4,22943,0.95,Uncertain detection,Uncertain segmentation
+00076_Img_112_1_2.jpg,Yes,Yes,"(258.0, 162.0)",22.0,"(255.7, 169.9)",80.5,18835,1.00,Both boundaries detected,Successful segmentation
+00077_Img_112_1_3.jpg,Yes,Yes,"(248.0, 158.0)",21.0,"(242.8, 163.2)",90.3,24294,0.97,Both boundaries detected,Successful segmentation
+00078_Img_112_1_4.jpg,Yes,Yes,"(238.0, 154.0)",20.0,"(234.6, 157.5)",87.0,22515,1.00,Both boundaries detected,Successful segmentation
+00080_Img_113_1_1.jpg,Yes,Yes,"(240.0, 156.0)",26.0,"(233.4, 160.3)",98.5,28336,1.00,Both boundaries detected,Successful segmentation
+00085_Img_114_1_1.jpg,Yes,Yes,"(248.0, 142.0)",29.0,"(243.3, 158.8)",85.6,20506,0.92,Both boundaries detected,Successful segmentation
+00090_Img_115_1_1.jpg,Yes,Yes,"(262.0, 164.0)",31.0,"(257.6, 167.5)",96.9,26492,1.00,Both boundaries detected,Successful segmentation
+00091_Img_115_1_2.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00096_Img_116_1_1.jpg,Yes,Yes,"(236.0, 170.0)",23.0,"(231.3, 172.5)",96.5,27643,1.00,Both boundaries detected,Successful segmentation
+00097_Img_116_1_2.jpg,Yes,Yes,"(220.0, 178.0)",28.0,"(217.6, 178.8)",91.2,23697,1.00,Both boundaries detected,Successful segmentation
+00099_Img_116_1_4.jpg,Yes,Yes,"(234.0, 174.0)",24.0,"(231.1, 179.2)",90.4,23866,1.00,Both boundaries detected,Successful segmentation
+00100_Img_116_1_5.jpg,Yes,Yes,"(250.0, 170.0)",28.0,"(246.3, 171.5)",91.8,24035,1.00,Both boundaries detected,Successful segmentation
+00101_Img_117_1_1.jpg,Yes,Yes,"(244.0, 164.0)",28.0,"(240.9, 157.0)",84.1,19893,0.97,Both boundaries detected,Successful segmentation
+00103_Img_117_1_3.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00104_Img_117_1_4.jpg,Yes,Yes,"(239.0, 133.0)",28.0,"(235.6, 129.8)",79.9,17724,0.93,Both boundaries detected,Successful segmentation
+00105_Img_117_1_5.jpg,Yes,Yes,"(246.0, 154.0)",28.0,"(242.7, 150.7)",78.0,16822,0.93,Both boundaries detected,Successful segmentation
+00106_Img_118_1_1.jpg,Yes,Yes,"(238.0, 150.0)",32.0,"(236.4, 164.0)",85.4,19788,1.00,Both boundaries detected,Successful segmentation
+00107_Img_118_1_2.jpg,Yes,Yes,"(248.0, 162.0)",31.0,"(244.8, 180.8)",83.1,19057,0.84,Partially occluded,Partially segmented (eyelid occluded)
+00108_Img_118_1_3.jpg,Yes,Yes,"(250.0, 168.0)",31.0,"(247.9, 171.8)",94.7,25189,1.00,Both boundaries detected,Successful segmentation
+00109_Img_118_1_4.jpg,Yes,Yes,"(250.0, 156.0)",31.0,"(250.8, 173.0)",88.5,21719,0.89,Both boundaries detected,Successful segmentation
+00110_Img_118_1_5.jpg,Yes,Yes,"(248.0, 164.0)",31.0,"(241.9, 165.6)",92.6,23958,1.00,Both boundaries detected,Successful segmentation
+00111_Img_119_1_1.jpg,Yes,Yes,"(236.0, 152.0)",32.0,"(232.2, 155.2)",92.6,23791,0.99,Both boundaries detected,Successful segmentation
+00112_Img_119_1_2.jpg,Yes,Yes,"(194.0, 130.0)",19.0,"(197.4, 145.2)",64.6,12200,0.74,Partially occluded,Partially segmented (eyelid occluded)
+00113_Img_119_1_3.jpg,Yes,Yes,"(256.0, 124.0)",35.0,"(253.8, 129.6)",93.5,23715,0.99,Both boundaries detected,Successful segmentation
+00114_Img_119_1_4.jpg,Yes,Yes,"(250.0, 140.0)",34.0,"(246.4, 144.1)",95.0,24803,1.00,Both boundaries detected,Successful segmentation
+00115_Img_119_1_5.jpg,Yes,Yes,"(206.0, 132.0)",33.0,"(204.0, 136.6)",95.6,25299,1.00,Both boundaries detected,Successful segmentation
+00116_Img_119_1_6.jpg,Yes,Yes,"(232.0, 148.0)",34.0,"(227.7, 151.2)",94.1,24213,1.00,Both boundaries detected,Successful segmentation
+00117_Img_12_1_1.jpg,Yes,Yes,"(232.0, 168.0)",24.0,"(228.5, 177.6)",86.4,21837,0.89,Both boundaries detected,Successful segmentation
+00118_Img_12_1_2.jpg,Yes,Yes,"(250.0, 162.0)",24.0,"(247.8, 174.2)",87.4,22381,0.91,Both boundaries detected,Successful segmentation
+00122_Img_120_1_1.jpg,Yes,Yes,"(230.0, 178.0)",29.0,"(232.3, 180.3)",93.4,24782,1.00,Both boundaries detected,Successful segmentation
+00124_Img_120_1_3.jpg,Yes,Yes,"(214.0, 184.0)",34.0,"(214.2, 189.3)",94.6,24483,1.00,Both boundaries detected,Successful segmentation
+00126_Img_120_1_5.jpg,Yes,Yes,"(186.0, 184.0)",31.0,"(185.1, 184.3)",88.5,21590,1.00,Both boundaries detected,Successful segmentation
+00127_Img_121_1_1.jpg,Yes,Yes,"(218.0, 144.0)",25.0,"(211.9, 153.7)",94.2,25924,1.00,Both boundaries detected,Successful segmentation
+00130_Img_121_1_4.jpg,Yes,Yes,"(236.0, 148.0)",24.0,"(231.5, 153.6)",95.9,27186,1.00,Both boundaries detected,Successful segmentation
+00132_Img_122_1_1.jpg,Yes,Yes,"(261.0, 173.0)",27.0,"(256.6, 178.6)",92.4,24516,1.00,Both boundaries detected,Successful segmentation
+00135_Img_122_1_4.jpg,Yes,Yes,"(257.0, 187.0)",28.0,"(252.1, 194.7)",93.5,25021,1.00,Both boundaries detected,Successful segmentation
+00137_Img_123_1_1.jpg,Yes,Yes,"(178.0, 92.0)",19.0,"(178.7, 115.6)",70.2,14614,0.79,Partially occluded,Partially segmented (eyelid occluded)
+00140_Img_123_1_4.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00142_Img_124_1_1.jpg,Yes,Yes,"(240.0, 164.0)",31.0,"(237.1, 166.2)",96.2,26092,1.00,Both boundaries detected,Successful segmentation
+00145_Img_124_1_4.jpg,Yes,Yes,"(222.0, 168.0)",32.0,"(219.2, 169.9)",95.3,25325,1.00,Both boundaries detected,Successful segmentation
+00147_Img_125_1_1.jpg,Yes,Yes,"(251.0, 160.0)",8.0,"(251.0, 166.8)",24.3,1682,0.79,Both boundaries detected,Successful segmentation
+00152_Img_126_1_1.jpg,Yes,Yes,"(270.0, 156.0)",26.0,"(266.8, 160.6)",91.7,24279,1.00,Both boundaries detected,Successful segmentation
+00153_Img_126_1_2.jpg,Yes,Yes,"(262.0, 154.0)",26.0,"(259.4, 159.1)",97.2,27560,1.00,Both boundaries detected,Successful segmentation
+00154_Img_126_1_3.jpg,Yes,Yes,"(256.0, 152.0)",25.0,"(251.7, 154.2)",90.4,23698,1.00,Both boundaries detected,Successful segmentation
+00156_Img_126_1_5.jpg,Yes,Yes,"(246.0, 160.0)",31.0,"(240.2, 165.1)",97.4,26820,1.00,Both boundaries detected,Successful segmentation
+00157_Img_127_1_1.jpg,Yes,Yes,"(230.0, 172.0)",25.0,"(227.6, 177.0)",90.9,24110,1.00,Both boundaries detected,Successful segmentation
+00162_Img_128_1_1.jpg,Yes,Yes,"(248.0, 170.0)",29.0,"(246.9, 170.6)",93.3,24722,1.00,Both boundaries detected,Successful segmentation
+00167_Img_129_1_1.jpg,Yes,Yes,"(238.0, 168.0)",27.0,"(232.7, 171.9)",92.7,24734,1.00,Both boundaries detected,Successful segmentation
+00169_Img_129_1_3.jpg,Yes,Yes,"(230.0, 166.0)",27.0,"(225.3, 172.2)",92.9,24852,1.00,Both boundaries detected,Successful segmentation
+00172_Img_13_1_1.jpg,Yes,Yes,"(248.0, 154.0)",30.0,"(247.7, 159.2)",90.3,22896,0.91,Both boundaries detected,Successful segmentation
+00174_Img_13_1_3.jpg,Yes,Yes,"(246.0, 146.0)",31.0,"(244.9, 149.6)",91.2,23228,0.94,Both boundaries detected,Successful segmentation
+00176_Img_13_1_5.jpg,Yes,Yes,"(235.0, 147.0)",31.0,"(232.0, 155.0)",88.0,21364,0.94,Both boundaries detected,Successful segmentation
+00177_Img_130_1_1.jpg,Yes,Yes,"(266.0, 168.0)",12.0,"(261.3, 174.0)",19.5,922,0.63,Partially occluded,Partially segmented (eyelid occluded)
+00179_Img_130_1_3.jpg,Yes,Yes,"(263.0, 169.0)",25.0,"(258.4, 169.6)",98.6,28554,1.00,Both boundaries detected,Successful segmentation
+00182_Img_131_1_1.jpg,Yes,Yes,"(244.0, 168.0)",28.0,"(242.8, 171.4)",97.7,27543,1.00,Both boundaries detected,Successful segmentation
+00185_Img_131_1_4.jpg,Yes,Yes,"(236.0, 168.0)",30.0,"(233.0, 175.0)",96.4,26394,1.00,Both boundaries detected,Successful segmentation
+00187_Img_132_1_1.jpg,Yes,Yes,"(254.0, 158.0)",34.0,"(249.2, 168.9)",94.0,24151,1.00,Both boundaries detected,Successful segmentation
+00192_Img_132_1_6.jpg,Yes,Yes,"(260.0, 144.0)",30.0,"(256.9, 151.1)",92.0,23744,1.00,Both boundaries detected,Successful segmentation
+00193_Img_133_1_1.jpg,Yes,Yes,"(254.0, 152.0)",26.0,"(253.7, 155.7)",95.1,26283,1.00,Both boundaries detected,Successful segmentation
+00194_Img_133_1_2.jpg,Yes,Yes,"(250.0, 152.0)",28.0,"(249.2, 155.7)",93.5,24994,1.00,Both boundaries detected,Successful segmentation
+00198_Img_134_1_1.jpg,Yes,Yes,"(254.0, 160.0)",27.0,"(252.3, 160.2)",96.4,26940,1.00,Both boundaries detected,Successful segmentation
+00203_Img_135_1_1.jpg,Yes,Yes,"(263.0, 165.0)",28.0,"(260.4, 165.9)",95.6,26285,1.00,Both boundaries detected,Successful segmentation
+00205_Img_135_1_3.jpg,Yes,Yes,"(278.0, 158.0)",29.0,"(273.7, 164.9)",94.4,25417,1.00,Both boundaries detected,Successful segmentation
+00207_Img_135_1_5.jpg,Yes,Yes,"(244.0, 160.0)",28.0,"(241.4, 167.0)",94.0,25351,1.00,Both boundaries detected,Successful segmentation
+00208_Img_136_1_1.jpg,Yes,Yes,"(254.0, 168.0)",30.0,"(249.0, 173.6)",96.0,26136,1.00,Both boundaries detected,Successful segmentation
+00213_Img_137_1_1.jpg,Yes,Yes,"(228.0, 168.0)",31.0,"(227.1, 169.1)",94.1,24832,1.00,Both boundaries detected,Successful segmentation
+00214_Img_137_1_2.jpg,Yes,Yes,"(242.0, 168.0)",36.0,"(240.4, 168.0)",95.6,24655,1.00,Both boundaries detected,Successful segmentation
+00216_Img_137_1_4.jpg,Yes,Yes,"(256.0, 142.0)",32.0,"(254.5, 148.7)",92.3,23613,1.00,Both boundaries detected,Successful segmentation
+00218_Img_138_1_1.jpg,Yes,Yes,"(247.0, 165.0)",27.0,"(243.2, 166.0)",90.9,23692,1.00,Both boundaries detected,Successful segmentation
+00219_Img_138_1_2.jpg,Yes,Yes,"(252.0, 160.0)",28.0,"(248.0, 160.9)",92.4,24349,1.00,Both boundaries detected,Successful segmentation
+00223_Img_139_1_1.jpg,Yes,Yes,"(250.0, 168.0)",31.0,"(241.4, 165.8)",92.6,23956,1.00,Both boundaries detected,Successful segmentation
+00225_Img_139_1_3.jpg,Yes,Yes,"(250.0, 156.0)",27.0,"(241.6, 159.3)",92.4,24554,1.00,Both boundaries detected,Successful segmentation
+00228_Img_14_1_1.jpg,Yes,Yes,"(238.0, 158.0)",27.0,"(238.7, 161.5)",93.3,25065,1.00,Both boundaries detected,Successful segmentation
+00229_Img_14_1_2.jpg,Yes,Yes,"(238.0, 156.0)",27.0,"(238.0, 160.3)",93.9,25422,1.00,Both boundaries detected,Successful segmentation
+00231_Img_14_1_4.jpg,Yes,Yes,"(234.0, 158.0)",27.0,"(233.7, 163.9)",93.5,25176,1.00,Both boundaries detected,Successful segmentation
+00232_Img_14_1_5.jpg,Yes,Yes,"(238.0, 156.0)",27.0,"(238.9, 160.4)",93.9,25429,1.00,Both boundaries detected,Successful segmentation
+00233_Img_140_1_1.jpg,Yes,Yes,"(236.0, 160.0)",32.0,"(233.8, 161.1)",94.2,24676,1.00,Both boundaries detected,Successful segmentation
+00236_Img_140_1_4.jpg,Yes,Yes,"(218.0, 150.0)",33.0,"(213.4, 157.3)",91.7,23012,1.00,Both boundaries detected,Successful segmentation
+00238_Img_141_1_1.jpg,Yes,Yes,"(252.0, 162.0)",28.0,"(249.8, 163.7)",97.3,27294,1.00,Both boundaries detected,Successful segmentation
+00241_Img_141_1_4.jpg,Yes,Yes,"(248.0, 164.0)",30.0,"(243.6, 163.0)",96.7,26559,1.00,Both boundaries detected,Successful segmentation
+00243_Img_142_1_1.jpg,Yes,Yes,"(257.0, 161.0)",31.0,"(252.5, 162.9)",96.2,26077,1.00,Both boundaries detected,Successful segmentation
+00245_Img_142_1_3.jpg,Yes,Yes,"(255.0, 137.0)",32.0,"(250.2, 137.0)",96.2,25890,1.00,Both boundaries detected,Successful segmentation
+00246_Img_142_1_4.jpg,Yes,Yes,"(252.0, 148.0)",27.0,"(247.4, 155.9)",96.1,26699,1.00,Both boundaries detected,Successful segmentation
+00248_Img_143_1_1.jpg,Yes,Yes,"(249.0, 173.0)",27.0,"(244.8, 179.5)",95.6,26447,1.00,Both boundaries detected,Successful segmentation
+00251_Img_143_1_4.jpg,Yes,Yes,"(231.0, 161.0)",27.0,"(229.1, 168.8)",95.1,26145,1.00,Both boundaries detected,Successful segmentation
+00252_Img_143_1_5.jpg,Yes,Yes,"(230.0, 164.0)",29.0,"(225.7, 171.9)",95.0,25764,1.00,Both boundaries detected,Successful segmentation
+00253_Img_144_1_1.jpg,Yes,Yes,"(240.0, 142.0)",29.0,"(235.8, 146.2)",96.1,26378,1.00,Both boundaries detected,Successful segmentation
+00254_Img_144_1_2.jpg,Yes,Yes,"(238.0, 146.0)",29.0,"(233.5, 153.5)",94.7,25595,1.00,Both boundaries detected,Successful segmentation
+00258_Img_145_1_1.jpg,Yes,Yes,"(252.0, 186.0)",29.0,"(247.7, 185.7)",93.5,24824,1.00,Both boundaries detected,Successful segmentation
+00260_Img_145_1_3.jpg,Yes,Yes,"(248.0, 186.0)",28.0,"(243.4, 192.2)",91.6,23938,1.00,Both boundaries detected,Successful segmentation
+00263_Img_146_1_1.jpg,Yes,Yes,"(238.0, 162.0)",27.0,"(236.0, 163.2)",99.3,28689,1.00,Both boundaries detected,Successful segmentation
+00264_Img_146_1_2.jpg,Yes,Yes,"(238.0, 154.0)",27.0,"(234.1, 162.9)",96.9,27231,1.00,Both boundaries detected,Successful segmentation
+00265_Img_146_1_3.jpg,Yes,Yes,"(238.0, 148.0)",28.0,"(236.3, 152.6)",98.8,28184,1.00,Both boundaries detected,Successful segmentation
+00266_Img_146_1_4.jpg,Yes,Yes,"(234.0, 136.0)",27.0,"(232.1, 139.1)",98.1,27981,1.00,Both boundaries detected,Successful segmentation
+00267_Img_146_1_5.jpg,Yes,Yes,"(240.0, 132.0)",27.0,"(236.1, 138.7)",97.0,27283,1.00,Both boundaries detected,Successful segmentation
+00268_Img_147_1_1.jpg,Yes,Yes,"(270.0, 174.0)",33.0,"(263.6, 180.8)",93.9,24378,1.00,Both boundaries detected,Successful segmentation
+00269_Img_147_1_2.jpg,Yes,Yes,"(267.0, 173.0)",35.0,"(263.4, 172.8)",96.3,25294,1.00,Both boundaries detected,Successful segmentation
+00272_Img_147_1_5.jpg,Yes,Yes,"(264.0, 180.0)",37.0,"(259.1, 180.7)",95.9,24619,1.00,Both boundaries detected,Successful segmentation
+00273_Img_148_1_1.jpg,Yes,Yes,"(246.0, 160.0)",29.0,"(241.7, 161.3)",94.9,25682,1.00,Both boundaries detected,Successful segmentation
+00276_Img_148_1_4.jpg,Yes,Yes,"(227.0, 173.0)",27.0,"(223.3, 175.9)",95.2,26184,1.00,Both boundaries detected,Successful segmentation
+00277_Img_148_1_5.jpg,Yes,Yes,"(234.0, 180.0)",28.0,"(229.0, 181.2)",96.3,26672,1.00,Both boundaries detected,Successful segmentation
+00278_Img_149_1_1.jpg,Yes,Yes,"(258.0, 160.0)",24.0,"(251.7, 164.6)",92.9,25347,1.00,Both boundaries detected,Successful segmentation
+00280_Img_149_1_3.jpg,Yes,Yes,"(270.0, 160.0)",23.0,"(264.1, 162.9)",92.7,25397,1.00,Both boundaries detected,Successful segmentation
+00283_Img_15_1_1.jpg,Yes,Yes,"(240.0, 164.0)",27.0,"(237.0, 168.2)",97.6,27621,1.00,Both boundaries detected,Successful segmentation
+00284_Img_15_1_2.jpg,Yes,Yes,"(232.0, 164.0)",27.0,"(228.9, 166.7)",97.3,27482,1.00,Both boundaries detected,Successful segmentation
+00286_Img_15_1_4.jpg,Yes,Yes,"(222.0, 168.0)",28.0,"(216.0, 168.8)",97.2,27263,1.00,Both boundaries detected,Successful segmentation
+00288_Img_150_1_1.jpg,Yes,Yes,"(250.0, 170.0)",25.0,"(245.8, 176.8)",89.5,23211,1.00,Both boundaries detected,Successful segmentation
+00291_Img_150_1_4.jpg,Yes,Yes,"(245.0, 181.0)",28.0,"(244.5, 181.9)",92.7,24559,0.97,Both boundaries detected,Successful segmentation
+00292_Img_150_1_5.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00293_Img_151_1_1.jpg,Yes,Yes,"(248.0, 158.0)",28.0,"(246.5, 165.0)",93.7,25127,1.00,Both boundaries detected,Successful segmentation
+00298_Img_152_1_1.jpg,Yes,Yes,"(260.0, 168.0)",31.0,"(258.2, 172.4)",94.6,25091,1.00,Both boundaries detected,Successful segmentation
+00303_Img_153_1_1.jpg,Yes,Yes,"(242.0, 170.0)",29.0,"(238.7, 172.0)",95.8,26223,1.00,Both boundaries detected,Successful segmentation
+00307_Img_153_1_5.jpg,Yes,Yes,"(228.0, 154.0)",31.0,"(225.4, 155.9)",94.1,24813,1.00,Both boundaries detected,Successful segmentation
+00308_Img_154_1_1.jpg,Yes,Yes,"(254.0, 176.0)",29.0,"(250.9, 189.3)",92.1,24103,0.96,Both boundaries detected,Successful segmentation
+00310_Img_154_1_3.jpg,Yes,Yes,"(246.0, 168.0)",31.0,"(242.5, 175.6)",96.0,25964,1.00,Both boundaries detected,Successful segmentation
+00311_Img_154_1_4.jpg,Yes,Yes,"(250.0, 178.0)",29.0,"(247.8, 189.5)",92.7,24391,0.97,Both boundaries detected,Successful segmentation
+00313_Img_155_1_1.jpg,Yes,Yes,"(253.0, 169.0)",30.0,"(247.6, 169.2)",94.5,25262,1.00,Both boundaries detected,Successful segmentation
+00317_Img_155_1_5.jpg,Yes,Yes,"(247.0, 165.0)",27.0,"(242.1, 187.6)",78.2,17430,0.74,Partially occluded,Partially segmented (eyelid occluded)
+00318_Img_156_1_1.jpg,Yes,Yes,"(241.0, 157.0)",25.0,"(235.4, 165.3)",80.7,18498,1.00,Both boundaries detected,Successful segmentation
+00323_Img_157_1_1.jpg,Yes,Yes,"(228.0, 168.0)",27.0,"(225.2, 171.0)",94.7,25921,1.00,Both boundaries detected,Successful segmentation
+00327_Img_157_1_5.jpg,Yes,Yes,"(224.0, 168.0)",30.0,"(221.0, 174.6)",94.8,25424,1.00,Both boundaries detected,Successful segmentation
+00328_Img_158_1_1.jpg,Yes,Yes,"(232.0, 164.0)",35.0,"(232.0, 166.7)",92.5,23014,0.98,Both boundaries detected,Successful segmentation
+00333_Img_159_1_1.jpg,Yes,Yes,"(246.0, 152.0)",28.0,"(242.3, 156.0)",88.4,22087,1.00,Both boundaries detected,Successful segmentation
+00334_Img_159_1_2.jpg,Yes,Yes,"(256.0, 152.0)",34.0,"(251.9, 153.6)",89.7,21664,1.00,Both boundaries detected,Successful segmentation
+00338_Img_16_1_1.jpg,Yes,Yes,"(246.0, 158.0)",26.0,"(242.0, 163.8)",92.4,24707,1.00,Both boundaries detected,Successful segmentation
+00339_Img_16_1_2.jpg,Yes,Yes,"(249.0, 165.0)",26.0,"(245.7, 167.8)",92.0,24485,1.00,Both boundaries detected,Successful segmentation
+00341_Img_16_1_4.jpg,Yes,Yes,"(254.0, 160.0)",27.0,"(249.3, 166.0)",93.9,25404,1.00,Both boundaries detected,Successful segmentation
+00342_Img_16_1_5.jpg,Yes,Yes,"(250.0, 164.0)",28.0,"(246.3, 168.8)",92.9,24645,1.00,Both boundaries detected,Successful segmentation
+00343_Img_160_1_1.jpg,Yes,Yes,"(256.0, 176.0)",27.0,"(251.8, 178.7)",93.8,25364,1.00,Both boundaries detected,Successful segmentation
+00345_Img_160_1_3.jpg,Yes,Yes,"(254.0, 178.0)",31.0,"(249.9, 183.3)",91.1,23149,0.97,Both boundaries detected,Successful segmentation
+00348_Img_161_1_1.jpg,Yes,Yes,"(236.0, 176.0)",24.0,"(231.9, 176.9)",94.5,26285,1.00,Both boundaries detected,Successful segmentation
+00349_Img_161_1_2.jpg,Yes,Yes,"(228.0, 180.0)",27.0,"(225.1, 184.8)",90.5,23429,1.00,Both boundaries detected,Successful segmentation
+00352_Img_161_1_5.jpg,Yes,Yes,"(214.0, 174.0)",26.0,"(212.3, 185.0)",86.6,21501,0.99,Both boundaries detected,Successful segmentation
+00353_Img_162_1_1.jpg,Yes,Yes,"(234.0, 164.0)",29.0,"(232.3, 163.5)",97.8,27442,1.00,Both boundaries detected,Successful segmentation
+00354_Img_162_1_2.jpg,Yes,Yes,"(234.0, 176.0)",35.0,"(234.0, 174.3)",95.0,24487,1.00,Both boundaries detected,Successful segmentation
+00355_Img_162_1_3.jpg,Yes,Yes,"(230.0, 180.0)",38.0,"(228.6, 178.8)",95.3,24033,1.00,Both boundaries detected,Successful segmentation
+00356_Img_162_1_4.jpg,Yes,Yes,"(232.0, 228.0)",20.0,"(231.8, 214.6)",88.4,23454,0.88,Uncertain detection,Uncertain segmentation
+00357_Img_162_1_5.jpg,Yes,Yes,"(248.0, 196.0)",23.0,"(243.6, 193.4)",95.6,27088,1.00,Uncertain detection,Uncertain segmentation
+00358_Img_163_1_1.jpg,Yes,Yes,"(223.0, 159.0)",24.0,"(218.3, 164.1)",92.5,25092,1.00,Both boundaries detected,Successful segmentation
+00359_Img_163_1_2.jpg,Yes,Yes,"(221.0, 165.0)",29.0,"(218.2, 170.4)",92.3,24145,1.00,Both boundaries detected,Successful segmentation
+00361_Img_163_1_4.jpg,Yes,Yes,"(221.0, 167.0)",26.0,"(216.1, 170.6)",91.5,24181,1.00,Both boundaries detected,Successful segmentation
+00362_Img_163_1_5.jpg,Yes,Yes,"(215.0, 173.0)",26.0,"(211.3, 180.6)",93.4,25307,1.00,Both boundaries detected,Successful segmentation
+00363_Img_164_1_1.jpg,Yes,Yes,"(249.0, 157.0)",26.0,"(245.3, 159.2)",92.8,24943,1.00,Both boundaries detected,Successful segmentation
+00368_Img_165_1_1.jpg,Yes,Yes,"(237.0, 161.0)",30.0,"(235.0, 161.4)",96.2,26255,1.00,Both boundaries detected,Successful segmentation
+00373_Img_166_1_1.jpg,Yes,Yes,"(260.0, 168.0)",31.0,"(255.3, 176.0)",93.1,24196,1.00,Both boundaries detected,Successful segmentation
+00377_Img_166_1_5.jpg,Yes,Yes,"(256.0, 172.0)",29.0,"(253.0, 180.9)",92.9,24505,1.00,Both boundaries detected,Successful segmentation
+00378_Img_167_1_1.jpg,Yes,Yes,"(256.0, 156.0)",29.0,"(255.3, 161.6)",97.2,27035,1.00,Both boundaries detected,Successful segmentation
+00382_Img_167_1_5.jpg,Yes,Yes,"(262.0, 148.0)",30.0,"(258.6, 152.0)",98.6,27712,1.00,Both boundaries detected,Successful segmentation
+00383_Img_168_1_1.jpg,Yes,Yes,"(233.0, 171.0)",32.0,"(225.5, 180.6)",88.8,21594,0.93,Both boundaries detected,Successful segmentation
+00388_Img_169_1_1.jpg,Yes,Yes,"(242.0, 159.0)",8.0,"(241.8, 165.7)",24.0,1665,0.73,Both boundaries detected,Partially segmented (eyelid occluded)
+00389_Img_169_1_2.jpg,Yes,Yes,"(251.0, 161.0)",9.0,"(250.3, 168.5)",25.6,1845,0.77,Both boundaries detected,Partially segmented (eyelid occluded)
+00390_Img_169_1_3.jpg,Yes,Yes,"(253.0, 173.0)",31.0,"(248.9, 180.3)",95.2,25489,1.00,Both boundaries detected,Successful segmentation
+00392_Img_169_1_5.jpg,Yes,Yes,"(271.0, 169.0)",30.0,"(269.1, 176.3)",93.7,24756,1.00,Both boundaries detected,Successful segmentation
+00393_Img_17_1_1.jpg,Yes,Yes,"(254.0, 152.0)",28.0,"(252.0, 160.7)",93.0,24721,1.00,Both boundaries detected,Successful segmentation
+00394_Img_17_1_2.jpg,Yes,Yes,"(254.0, 148.0)",29.0,"(251.9, 155.2)",92.9,24517,1.00,Both boundaries detected,Successful segmentation
+00395_Img_17_1_3.jpg,Yes,Yes,"(258.0, 136.0)",31.0,"(254.8, 143.9)",94.3,24915,1.00,Both boundaries detected,Successful segmentation
+00397_Img_17_1_5.jpg,Yes,Yes,"(266.0, 158.0)",28.0,"(263.2, 167.5)",94.2,25464,1.00,Both boundaries detected,Successful segmentation
+00398_Img_170_1_1.jpg,Yes,Yes,"(250.0, 168.0)",36.0,"(244.9, 172.4)",97.7,25945,1.00,Both boundaries detected,Successful segmentation
+00403_Img_171_1_1.jpg,Yes,Yes,"(231.0, 185.0)",27.0,"(230.7, 192.4)",93.9,25412,1.00,Both boundaries detected,Successful segmentation
+00405_Img_171_1_3.jpg,Yes,Yes,"(231.0, 185.0)",36.0,"(230.6, 184.1)",90.7,21769,1.00,Both boundaries detected,Successful segmentation
+00408_Img_172_1_1.jpg,Yes,Yes,"(243.0, 153.0)",29.0,"(238.6, 151.0)",92.1,24047,1.00,Both boundaries detected,Successful segmentation
+00410_Img_172_1_3.jpg,Yes,Yes,"(233.0, 157.0)",28.0,"(228.8, 156.2)",93.0,24731,1.00,Both boundaries detected,Successful segmentation
+00413_Img_173_1_1.jpg,Yes,Yes,"(250.0, 172.0)",24.0,"(247.9, 172.7)",89.5,23343,1.00,Both boundaries detected,Successful segmentation
+00415_Img_173_1_3.jpg,Yes,Yes,"(252.0, 172.0)",24.0,"(254.7, 175.2)",94.6,26319,1.00,Both boundaries detected,Successful segmentation
+00418_Img_174_1_1.jpg,Yes,Yes,"(242.0, 168.0)",33.0,"(243.6, 170.8)",92.6,23557,0.96,Both boundaries detected,Successful segmentation
+00423_Img_175_1_1.jpg,Yes,Yes,"(246.0, 154.0)",31.0,"(241.5, 156.7)",91.0,23036,1.00,Both boundaries detected,Successful segmentation
+00427_Img_175_1_5.jpg,Yes,Yes,"(249.0, 149.0)",31.0,"(243.3, 148.4)",94.2,24876,1.00,Both boundaries detected,Successful segmentation
+00428_Img_176_1_1.jpg,Yes,Yes,"(232.0, 156.0)",32.0,"(229.4, 156.8)",97.8,26837,1.00,Both boundaries detected,Successful segmentation
+00429_Img_176_1_2.jpg,Yes,Yes,"(235.0, 149.0)",31.0,"(232.2, 153.6)",94.5,25128,1.00,Both boundaries detected,Successful segmentation
+00432_Img_176_1_5.jpg,Yes,Yes,"(235.0, 153.0)",34.0,"(233.4, 155.7)",97.6,26328,1.00,Both boundaries detected,Successful segmentation
+00433_Img_176_1_6.jpg,Yes,Yes,"(236.0, 136.0)",34.0,"(233.3, 145.9)",94.5,24580,1.00,Both boundaries detected,Successful segmentation
+00434_Img_177_1_1.jpg,Yes,Yes,"(250.0, 162.0)",25.0,"(246.2, 165.9)",97.1,27697,1.00,Both boundaries detected,Successful segmentation
+00435_Img_177_1_2.jpg,Yes,Yes,"(254.0, 160.0)",29.0,"(248.5, 161.2)",98.1,27600,1.00,Both boundaries detected,Successful segmentation
+00436_Img_177_1_3.jpg,Yes,Yes,"(262.0, 156.0)",29.0,"(256.5, 157.1)",97.2,27027,1.00,Both boundaries detected,Successful segmentation
+00438_Img_177_1_5.jpg,Yes,Yes,"(254.0, 168.0)",31.0,"(248.5, 168.7)",97.7,26991,1.00,Both boundaries detected,Successful segmentation
+00439_Img_178_1_1.jpg,Yes,Yes,"(262.0, 156.0)",31.0,"(256.6, 160.3)",97.0,26574,1.00,Both boundaries detected,Successful segmentation
+00444_Img_179_1_1.jpg,Yes,Yes,"(240.0, 164.0)",32.0,"(235.8, 170.5)",95.1,25183,1.00,Both boundaries detected,Successful segmentation
+00445_Img_179_1_2.jpg,Yes,Yes,"(247.0, 165.0)",30.0,"(243.9, 169.3)",91.7,23644,1.00,Both boundaries detected,Successful segmentation
+00448_Img_179_1_5.jpg,Yes,Yes,"(280.0, 150.0)",30.0,"(275.0, 162.1)",88.9,22182,0.94,Both boundaries detected,Successful segmentation
+00449_Img_18_1_1.jpg,Yes,Yes,"(230.0, 166.0)",28.0,"(226.5, 165.2)",94.1,25355,1.00,Both boundaries detected,Successful segmentation
+00450_Img_18_1_2.jpg,Yes,Yes,"(288.0, 158.0)",31.0,"(286.8, 159.4)",97.1,26630,1.00,Both boundaries detected,Successful segmentation
+00451_Img_18_1_3.jpg,Yes,Yes,"(226.0, 148.0)",31.0,"(223.8, 161.1)",87.2,21019,0.86,Both boundaries detected,Successful segmentation
+00452_Img_18_1_4.jpg,Yes,Yes,"(214.0, 150.0)",29.0,"(209.5, 149.2)",94.6,25493,1.00,Both boundaries detected,Successful segmentation
+00453_Img_18_1_5.jpg,Yes,Yes,"(220.0, 152.0)",30.0,"(217.2, 158.8)",95.5,25833,1.00,Both boundaries detected,Successful segmentation
+00454_Img_180_1_1.jpg,Yes,Yes,"(240.0, 160.0)",26.0,"(238.4, 167.2)",91.1,23927,1.00,Both boundaries detected,Successful segmentation
+00459_Img_181_1_1.jpg,Yes,Yes,"(238.0, 188.0)",40.0,"(234.2, 187.9)",95.4,23600,1.00,Both boundaries detected,Successful segmentation
+00460_Img_181_1_2.jpg,Yes,Yes,"(242.0, 156.0)",40.0,"(238.3, 156.2)",94.7,23155,1.00,Both boundaries detected,Successful segmentation
+00461_Img_181_1_3.jpg,Yes,Yes,"(246.0, 172.0)",37.0,"(243.0, 174.8)",96.0,24637,1.00,Both boundaries detected,Successful segmentation
+00462_Img_181_1_4.jpg,Yes,Yes,"(250.0, 148.0)",35.0,"(246.0, 153.8)",93.4,23584,1.00,Both boundaries detected,Successful segmentation
+00464_Img_182_1_1.jpg,Yes,Yes,"(244.0, 160.0)",32.0,"(239.0, 159.9)",96.0,25765,1.00,Both boundaries detected,Successful segmentation
+00466_Img_182_1_3.jpg,Yes,Yes,"(248.0, 160.0)",32.0,"(245.1, 163.7)",92.3,23583,1.00,Both boundaries detected,Successful segmentation
+00468_Img_182_1_5.jpg,Yes,Yes,"(250.0, 160.0)",30.0,"(242.8, 163.4)",93.8,24857,0.99,Both boundaries detected,Successful segmentation
+00469_Img_183_1_1.jpg,Yes,Yes,"(237.0, 169.0)",27.0,"(236.1, 176.1)",95.2,26194,1.00,Both boundaries detected,Successful segmentation
+00474_Img_184_1_1.jpg,Yes,Yes,"(244.0, 168.0)",28.0,"(242.5, 181.1)",88.2,22110,0.91,Both boundaries detected,Successful segmentation
+00475_Img_184_1_2.jpg,Yes,Yes,"(242.0, 164.0)",31.0,"(235.8, 170.0)",93.0,24211,0.97,Both boundaries detected,Successful segmentation
+00476_Img_184_1_3.jpg,Yes,Yes,"(238.0, 160.0)",31.0,"(234.6, 162.6)",93.6,24527,0.99,Both boundaries detected,Successful segmentation
+00479_Img_184_1_6.jpg,Yes,Yes,"(246.0, 144.0)",32.0,"(241.3, 148.6)",92.0,23403,0.95,Both boundaries detected,Successful segmentation
+00480_Img_185_1_1.jpg,Yes,Yes,"(252.0, 170.0)",26.0,"(245.8, 171.8)",97.1,27495,1.00,Both boundaries detected,Successful segmentation
+00485_Img_186_1_1.jpg,Yes,Yes,"(255.0, 185.0)",28.0,"(252.5, 192.1)",94.7,25732,1.00,Both boundaries detected,Successful segmentation
+00490_Img_187_1_1.jpg,Yes,Yes,"(252.0, 160.0)",24.0,"(247.6, 164.4)",99.4,29278,1.00,Both boundaries detected,Successful segmentation
+00495_Img_188_1_1.jpg,Yes,Yes,"(255.0, 153.0)",25.0,"(250.1, 156.2)",89.1,22971,1.00,Both boundaries detected,Successful segmentation
+00500_Img_189_1_1.jpg,Yes,Yes,"(232.0, 158.0)",31.0,"(231.2, 160.1)",91.9,23530,1.00,Both boundaries detected,Successful segmentation
+00504_Img_189_1_5.jpg,Yes,Yes,"(228.0, 168.0)",28.0,"(226.3, 168.4)",92.2,24286,1.00,Both boundaries detected,Successful segmentation
+00505_Img_19_1_1.jpg,Yes,Yes,"(244.0, 170.0)",29.0,"(240.2, 175.3)",88.5,22107,0.98,Both boundaries detected,Successful segmentation
+00508_Img_19_1_4.jpg,Yes,Yes,"(252.0, 172.0)",30.0,"(248.4, 175.9)",88.8,22054,1.00,Both boundaries detected,Successful segmentation
+00510_Img_190_1_1.jpg,Yes,Yes,"(232.0, 156.0)",33.0,"(228.6, 155.8)",93.5,24069,1.00,Both boundaries detected,Successful segmentation
+00513_Img_190_1_4.jpg,Yes,Yes,"(196.0, 152.0)",28.0,"(191.8, 153.0)",94.3,25501,1.00,Both boundaries detected,Successful segmentation
+00514_Img_190_1_5.jpg,Yes,Yes,"(220.0, 156.0)",30.0,"(215.0, 158.1)",94.2,25048,1.00,Both boundaries detected,Successful segmentation
+00515_Img_191_1_1.jpg,Yes,Yes,"(244.0, 162.0)",33.0,"(237.7, 168.9)",96.0,25543,1.00,Both boundaries detected,Successful segmentation
+00516_Img_191_1_2.jpg,Yes,Yes,"(240.0, 158.0)",34.0,"(238.8, 162.5)",88.4,20947,1.00,Both boundaries detected,Successful segmentation
+00520_Img_192_1_1.jpg,Yes,Yes,"(228.0, 172.0)",32.0,"(226.6, 176.8)",96.0,25780,1.00,Both boundaries detected,Successful segmentation
+00521_Img_192_1_2.jpg,Yes,Yes,"(235.0, 171.0)",32.0,"(232.2, 173.7)",97.3,26520,1.00,Both boundaries detected,Successful segmentation
+00522_Img_192_1_3.jpg,Yes,Yes,"(250.0, 106.0)",17.0,"(245.2, 130.6)",62.6,11699,0.76,Partially occluded,Partially segmented (eyelid occluded)
+00525_Img_193_1_1.jpg,Yes,Yes,"(255.0, 165.0)",28.0,"(255.1, 170.8)",94.4,25537,1.00,Both boundaries detected,Successful segmentation
+00526_Img_193_1_2.jpg,Yes,Yes,"(251.0, 169.0)",31.0,"(252.6, 171.6)",95.8,25823,1.00,Both boundaries detected,Successful segmentation
+00529_Img_193_1_5.jpg,Yes,Yes,"(238.0, 164.0)",30.0,"(237.0, 168.8)",95.8,26004,1.00,Both boundaries detected,Successful segmentation
+00530_Img_194_1_1.jpg,Yes,Yes,"(222.0, 152.0)",20.0,"(218.1, 152.9)",95.3,27306,1.00,Both boundaries detected,Successful segmentation
+00531_Img_194_1_2.jpg,Yes,Yes,"(230.0, 152.0)",22.0,"(223.5, 165.2)",92.9,25620,0.97,Both boundaries detected,Successful segmentation
+00535_Img_195_1_1.jpg,Yes,Yes,"(234.0, 160.0)",31.0,"(234.3, 167.6)",91.2,23113,1.00,Both boundaries detected,Successful segmentation
+00536_Img_195_1_2.jpg,Yes,Yes,"(237.0, 169.0)",35.0,"(236.2, 168.2)",91.8,22594,1.00,Both boundaries detected,Successful segmentation
+00539_Img_195_1_5.jpg,Yes,Yes,"(239.0, 181.0)",33.0,"(235.9, 178.9)",92.4,23448,1.00,Both boundaries detected,Successful segmentation
+00540_Img_196_1_1.jpg,Yes,Yes,"(248.0, 162.0)",28.0,"(245.1, 171.3)",94.7,25703,1.00,Both boundaries detected,Successful segmentation
+00541_Img_196_1_2.jpg,Yes,Yes,"(248.0, 162.0)",28.0,"(241.8, 167.3)",93.3,24906,1.00,Both boundaries detected,Successful segmentation
+00542_Img_196_1_3.jpg,Yes,Yes,"(244.0, 162.0)",28.0,"(237.8, 168.5)",90.0,23047,1.00,Both boundaries detected,Successful segmentation
+00543_Img_196_1_4.jpg,Yes,Yes,"(240.0, 166.0)",28.0,"(235.2, 175.5)",93.8,25228,1.00,Both boundaries detected,Successful segmentation
+00545_Img_197_1_1.jpg,Yes,Yes,"(264.0, 178.0)",24.0,"(259.0, 179.3)",89.4,23324,1.00,Both boundaries detected,Successful segmentation
+00550_Img_198_1_1.jpg,Yes,Yes,"(231.0, 157.0)",27.0,"(227.1, 163.7)",90.4,23391,1.00,Both boundaries detected,Successful segmentation
+00553_Img_198_1_4.jpg,Yes,Yes,"(239.0, 139.0)",25.0,"(233.6, 148.3)",89.6,23269,1.00,Both boundaries detected,Successful segmentation
+00554_Img_198_1_5.jpg,Yes,Yes,"(239.0, 133.0)",24.0,"(235.4, 140.2)",92.4,25003,1.00,Both boundaries detected,Successful segmentation
+00555_Img_199_1_1.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00556_Img_199_1_2.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00557_Img_199_1_3.jpg,Yes,Yes,"(230.0, 158.0)",29.0,"(231.0, 164.3)",87.5,21414,1.00,Both boundaries detected,Successful segmentation
+00560_Img_2_1_1.jpg,Yes,Yes,"(242.0, 158.0)",29.0,"(238.2, 160.2)",93.9,25051,1.00,Both boundaries detected,Successful segmentation
+00563_Img_2_1_4.jpg,Yes,Yes,"(244.0, 160.0)",30.0,"(238.8, 165.7)",92.4,24042,1.00,Both boundaries detected,Successful segmentation
+00564_Img_2_1_5.jpg,Yes,Yes,"(232.0, 176.0)",30.0,"(227.7, 176.9)",95.4,25799,1.00,Both boundaries detected,Successful segmentation
+00565_Img_20_1_1.jpg,Yes,Yes,"(258.0, 166.0)",22.0,"(255.0, 167.9)",94.1,26289,1.00,Both boundaries detected,Successful segmentation
+00568_Img_20_1_4.jpg,Yes,Yes,"(244.0, 168.0)",23.0,"(237.5, 175.0)",86.4,21787,1.00,Both boundaries detected,Successful segmentation
+00570_Img_200_1_1.jpg,Yes,Yes,"(249.0, 167.0)",24.0,"(244.3, 160.9)",83.4,20179,0.92,Both boundaries detected,Successful segmentation
+00571_Img_200_1_2.jpg,Yes,Yes,"(254.0, 172.0)",23.0,"(250.2, 166.0)",84.4,20814,0.96,Both boundaries detected,Successful segmentation
+00575_Img_201_1_1.jpg,Yes,Yes,"(262.0, 170.0)",24.0,"(256.7, 176.4)",90.1,23778,1.00,Both boundaries detected,Successful segmentation
+00577_Img_201_1_3.jpg,Yes,Yes,"(260.0, 156.0)",28.0,"(253.1, 167.6)",85.8,20869,0.86,Both boundaries detected,Successful segmentation
+00578_Img_201_1_4.jpg,Yes,Yes,"(264.0, 150.0)",27.0,"(258.1, 162.2)",83.9,19983,0.89,Both boundaries detected,Successful segmentation
+00579_Img_201_1_5.jpg,Yes,Yes,"(266.0, 152.0)",21.0,"(260.0, 178.7)",72.9,15846,0.71,Partially occluded,Partially segmented (eyelid occluded)
+00580_Img_201_1_6.jpg,Yes,Yes,"(167.0, 191.0)",14.0,"(167.7, 192.0)",58.6,10196,0.99,Uncertain detection,Uncertain segmentation
+00581_Img_202_1_1.jpg,Yes,Yes,"(267.0, 157.0)",24.0,"(262.7, 159.6)",94.0,25997,1.00,Both boundaries detected,Successful segmentation
+00586_Img_203_1_1.jpg,Yes,Yes,"(224.0, 164.0)",24.0,"(218.1, 182.1)",79.5,18257,0.87,Both boundaries detected,Successful segmentation
+00591_Img_204_1_1.jpg,Yes,Yes,"(236.0, 144.0)",30.0,"(229.5, 153.8)",84.3,19648,0.85,Both boundaries detected,Successful segmentation
+00592_Img_204_1_2.jpg,Yes,Yes,"(238.0, 140.0)",30.0,"(232.1, 145.6)",90.7,23032,0.98,Both boundaries detected,Successful segmentation
+00596_Img_205_1_1.jpg,Yes,Yes,"(264.0, 184.0)",39.0,"(262.4, 184.4)",96.6,24525,1.00,Both boundaries detected,Successful segmentation
+00601_Img_206_1_1.jpg,Yes,Yes,"(244.0, 148.0)",23.0,"(240.2, 152.0)",93.3,25713,1.00,Both boundaries detected,Successful segmentation
+00602_Img_206_1_2.jpg,Yes,Yes,"(238.0, 146.0)",22.0,"(233.8, 167.9)",79.0,18395,0.86,Partially occluded,Partially segmented (eyelid occluded)
+00603_Img_206_1_3.jpg,Yes,Yes,"(244.0, 136.0)",23.0,"(239.7, 143.7)",90.1,23926,1.00,Both boundaries detected,Successful segmentation
+00606_Img_207_1_1.jpg,Yes,Yes,"(247.0, 157.0)",26.0,"(241.0, 162.2)",90.1,23375,0.99,Both boundaries detected,Successful segmentation
+00609_Img_207_1_4.jpg,Yes,Yes,"(233.0, 149.0)",23.0,"(227.3, 156.5)",90.5,24093,1.00,Both boundaries detected,Successful segmentation
+00611_Img_208_1_1.jpg,Yes,Yes,"(262.0, 168.0)",33.0,"(257.6, 166.4)",97.0,26181,1.00,Both boundaries detected,Successful segmentation
+00616_Img_209_1_1.jpg,Yes,Yes,"(241.0, 201.0)",39.0,"(235.7, 196.6)",93.8,22875,0.99,Both boundaries detected,Successful segmentation
+00617_Img_209_1_2.jpg,Yes,Yes,"(246.0, 164.0)",31.0,"(242.3, 169.9)",92.9,24101,1.00,Both boundaries detected,Successful segmentation
+00621_Img_21_1_1.jpg,Yes,Yes,"(232.0, 160.0)",29.0,"(228.2, 164.6)",91.4,23631,1.00,Both boundaries detected,Successful segmentation
+00625_Img_21_1_5.jpg,Yes,Yes,"(236.0, 168.0)",28.0,"(230.5, 167.1)",92.4,24350,1.00,Both boundaries detected,Successful segmentation
+00626_Img_210_1_1.jpg,Yes,Yes,"(248.0, 168.0)",28.0,"(247.3, 168.8)",90.8,23446,1.00,Both boundaries detected,Successful segmentation
+00630_Img_210_1_5.jpg,Yes,Yes,"(234.0, 180.0)",27.0,"(233.7, 182.7)",90.0,23167,0.96,Both boundaries detected,Successful segmentation
+00631_Img_211_1_1.jpg,Yes,Yes,"(256.0, 148.0)",31.0,"(251.7, 155.9)",91.9,23623,1.00,Both boundaries detected,Successful segmentation
+00632_Img_211_1_2.jpg,Yes,Yes,"(262.0, 168.0)",40.0,"(255.6, 166.3)",86.7,18762,0.82,Both boundaries detected,Successful segmentation
+00633_Img_211_1_3.jpg,Yes,Yes,"(254.0, 168.0)",41.0,"(250.5, 163.5)",90.6,20640,0.89,Both boundaries detected,Successful segmentation
+00635_Img_211_1_5.jpg,Yes,Yes,"(268.0, 160.0)",41.0,"(263.0, 161.5)",87.1,18774,0.83,Both boundaries detected,Successful segmentation
+00636_Img_212_1_1.jpg,Yes,Yes,"(238.0, 170.0)",33.0,"(236.4, 173.5)",96.8,26002,1.00,Both boundaries detected,Successful segmentation
+00637_Img_212_1_2.jpg,Yes,Yes,"(238.0, 170.0)",33.0,"(236.5, 171.4)",98.8,27270,1.00,Both boundaries detected,Successful segmentation
+00641_Img_213_1_1.jpg,Yes,Yes,"(246.0, 156.0)",28.0,"(244.6, 159.6)",92.2,24334,1.00,Both boundaries detected,Successful segmentation
+00642_Img_213_1_2.jpg,Yes,Yes,"(252.0, 156.0)",28.0,"(250.2, 160.0)",91.9,24122,1.00,Both boundaries detected,Successful segmentation
+00646_Img_214_1_1.jpg,Yes,Yes,"(242.0, 168.0)",28.0,"(240.1, 169.1)",97.5,27404,1.00,Both boundaries detected,Successful segmentation
+00651_Img_215_1_1.jpg,Yes,Yes,"(256.0, 158.0)",29.0,"(252.0, 160.1)",91.3,23559,1.00,Both boundaries detected,Successful segmentation
+00652_Img_215_1_2.jpg,Yes,Yes,"(242.0, 166.0)",30.0,"(238.0, 166.8)",90.5,22917,1.00,Both boundaries detected,Successful segmentation
+00656_Img_216_1_1.jpg,Yes,Yes,"(240.0, 160.0)",30.0,"(237.2, 163.5)",93.5,24678,0.99,Both boundaries detected,Successful segmentation
+00657_Img_216_1_2.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00661_Img_217_1_1.jpg,Yes,Yes,"(260.0, 160.0)",35.0,"(254.7, 166.6)",98.6,26667,1.00,Both boundaries detected,Successful segmentation
+00666_Img_218_1_1.jpg,Yes,Yes,"(258.0, 172.0)",28.0,"(252.5, 173.5)",95.2,26014,1.00,Both boundaries detected,Successful segmentation
+00669_Img_218_1_4.jpg,Yes,Yes,"(244.0, 176.0)",27.0,"(240.2, 180.5)",95.4,26292,1.00,Both boundaries detected,Successful segmentation
+00671_Img_219_1_1.jpg,Yes,Yes,"(236.0, 160.0)",24.0,"(235.1, 168.5)",95.0,26598,1.00,Both boundaries detected,Successful segmentation
+00676_Img_22_1_1.jpg,Yes,Yes,"(238.0, 158.0)",29.0,"(234.8, 161.7)",92.2,24220,0.98,Both boundaries detected,Successful segmentation
+00679_Img_22_1_4.jpg,Yes,Yes,"(249.0, 157.0)",22.0,"(246.9, 182.4)",73.3,15917,0.67,Partially occluded,Partially segmented (eyelid occluded)
+00680_Img_22_1_5.jpg,Yes,Yes,"(246.0, 160.0)",28.0,"(244.2, 157.0)",95.0,25903,1.00,Both boundaries detected,Successful segmentation
+00681_Img_220_1_1.jpg,Yes,Yes,"(240.0, 158.0)",27.0,"(235.6, 165.6)",94.3,25701,1.00,Both boundaries detected,Successful segmentation
+00682_Img_220_1_2.jpg,Yes,Yes,"(238.0, 162.0)",24.0,"(233.3, 164.4)",98.0,28383,1.00,Both boundaries detected,Successful segmentation
+00686_Img_221_1_1.jpg,Yes,Yes,"(234.0, 156.0)",25.0,"(231.0, 156.0)",95.2,26534,1.00,Both boundaries detected,Successful segmentation
+00687_Img_221_1_2.jpg,Yes,Yes,"(194.0, 160.0)",25.0,"(191.1, 163.6)",94.1,25919,1.00,Both boundaries detected,Successful segmentation
+00688_Img_221_1_3.jpg,Yes,Yes,"(250.0, 172.0)",41.0,"(245.6, 171.7)",91.7,21181,1.00,Both boundaries detected,Successful segmentation
+00691_Img_222_1_1.jpg,Yes,Yes,"(229.0, 173.0)",28.0,"(226.2, 174.7)",98.5,28023,1.00,Both boundaries detected,Successful segmentation
+00692_Img_222_1_2.jpg,Yes,Yes,"(224.0, 174.0)",27.0,"(221.2, 174.9)",98.5,28179,1.00,Both boundaries detected,Successful segmentation
+00693_Img_222_1_3.jpg,Yes,Yes,"(225.0, 177.0)",27.0,"(222.2, 181.5)",97.5,27571,1.00,Both boundaries detected,Successful segmentation
+00695_Img_222_1_5.jpg,Yes,Yes,"(203.0, 189.0)",30.0,"(200.0, 190.0)",97.9,27272,1.00,Both boundaries detected,Successful segmentation
+00696_Img_223_1_1.jpg,Yes,Yes,"(223.0, 153.0)",21.0,"(221.6, 168.8)",80.3,19087,0.89,Both boundaries detected,Successful segmentation
+00700_Img_223_1_5.jpg,Yes,Yes,"(217.0, 175.0)",40.0,"(219.8, 183.0)",86.4,18684,0.82,Both boundaries detected,Successful segmentation
+00701_Img_224_1_1.jpg,Yes,Yes,"(240.0, 154.0)",25.0,"(235.8, 161.6)",94.0,25853,1.00,Both boundaries detected,Successful segmentation
+00706_Img_225_1_1.jpg,Yes,Yes,"(253.0, 161.0)",37.0,"(251.2, 160.6)",92.5,22617,1.00,Both boundaries detected,Successful segmentation
+00708_Img_225_1_3.jpg,Yes,Yes,"(251.0, 145.0)",30.0,"(245.5, 154.7)",91.0,23317,0.93,Both boundaries detected,Successful segmentation
+00709_Img_225_1_4.jpg,Yes,Yes,"(251.0, 159.0)",35.0,"(249.5, 159.1)",92.4,22964,1.00,Both boundaries detected,Successful segmentation
+00711_Img_226_1_1.jpg,Yes,Yes,"(256.0, 174.0)",32.0,"(253.8, 178.0)",96.2,25870,1.00,Both boundaries detected,Successful segmentation
+00716_Img_227_1_1.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00720_Img_227_1_5.jpg,Yes,Yes,"(182.0, 113.0)",14.0,"(186.9, 126.4)",40.2,4562,0.73,Partially occluded,Partially segmented (eyelid occluded)
+00721_Img_228_1_1.jpg,Yes,Yes,"(262.0, 166.0)",31.0,"(256.0, 184.0)",86.9,21129,0.83,Both boundaries detected,Successful segmentation
+00726_Img_229_1_1.jpg,Yes,Yes,"(222.0, 160.0)",29.0,"(218.3, 160.7)",89.1,22326,1.00,Both boundaries detected,Successful segmentation
+00731_Img_23_1_1.jpg,Yes,Yes,"(256.0, 158.0)",23.0,"(254.0, 163.6)",87.2,22254,1.00,Both boundaries detected,Successful segmentation
+00732_Img_23_1_2.jpg,Yes,Yes,"(259.0, 161.0)",21.0,"(256.8, 166.2)",87.8,22873,1.00,Both boundaries detected,Successful segmentation
+00736_Img_230_1_1.jpg,Yes,Yes,"(252.0, 164.0)",26.0,"(251.1, 163.6)",92.1,24528,0.99,Both boundaries detected,Successful segmentation
+00738_Img_230_1_3.jpg,Yes,Yes,"(240.0, 162.0)",31.0,"(239.6, 158.5)",91.3,23178,0.99,Both boundaries detected,Successful segmentation
+00739_Img_230_1_4.jpg,Yes,Yes,"(240.0, 170.0)",29.0,"(238.6, 167.2)",91.8,23850,1.00,Both boundaries detected,Successful segmentation
+00740_Img_230_1_5.jpg,Yes,Yes,"(236.0, 174.0)",28.0,"(232.0, 175.6)",87.4,21554,1.00,Both boundaries detected,Successful segmentation
+00741_Img_231_1_1.jpg,Yes,Yes,"(258.0, 166.0)",31.0,"(254.3, 175.7)",87.7,21193,1.00,Both boundaries detected,Successful segmentation
+00743_Img_231_1_3.jpg,Yes,Yes,"(244.0, 162.0)",30.0,"(240.8, 170.5)",88.8,22006,1.00,Both boundaries detected,Successful segmentation
+00746_Img_232_1_1.jpg,Yes,Yes,"(222.0, 168.0)",32.0,"(220.3, 170.0)",91.4,23063,1.00,Both boundaries detected,Successful segmentation
+00751_Img_233_1_1.jpg,Yes,Yes,"(253.0, 157.0)",27.0,"(254.5, 163.5)",94.5,25790,1.00,Both boundaries detected,Successful segmentation
+00756_Img_234_1_1.jpg,Yes,Yes,"(248.0, 164.0)",26.0,"(243.3, 171.2)",88.5,22498,1.00,Both boundaries detected,Successful segmentation
+00757_Img_234_1_2.jpg,Yes,Yes,"(242.0, 162.0)",27.0,"(237.7, 168.4)",89.3,22776,1.00,Both boundaries detected,Successful segmentation
+00761_Img_235_1_1.jpg,Yes,Yes,"(244.0, 160.0)",30.0,"(236.8, 172.7)",93.1,24468,0.98,Both boundaries detected,Successful segmentation
+00766_Img_236_1_1.jpg,Yes,Yes,"(252.0, 156.0)",31.0,"(249.9, 165.2)",97.1,26587,1.00,Both boundaries detected,Successful segmentation
+00767_Img_236_1_2.jpg,Yes,Yes,"(227.0, 169.0)",26.0,"(229.2, 198.3)",67.5,13553,0.77,Partially occluded,Partially segmented (eyelid occluded)
+00768_Img_236_1_3.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00772_Img_237_1_1.jpg,Yes,Yes,"(282.0, 56.0)",12.0,"(283.1, 60.9)",21.8,1068,0.90,Both boundaries detected,Successful segmentation
+00777_Img_238_1_1.jpg,Yes,Yes,"(220.0, 164.0)",24.0,"(215.0, 169.9)",90.7,24082,1.00,Both boundaries detected,Successful segmentation
+00782_Img_239_1_1.jpg,Yes,Yes,"(246.0, 160.0)",30.0,"(242.3, 165.8)",93.4,24613,1.00,Both boundaries detected,Successful segmentation
+00783_Img_239_1_2.jpg,Yes,Yes,"(250.0, 162.0)",30.0,"(252.6, 184.5)",72.4,13890,0.84,Partially occluded,Partially segmented (eyelid occluded)
+00784_Img_239_1_3.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00786_Img_239_1_5.jpg,Yes,Yes,"(252.0, 148.0)",31.0,"(249.8, 152.7)",93.8,24639,0.99,Both boundaries detected,Successful segmentation
+00788_Img_24_1_1.jpg,Yes,Yes,"(250.0, 146.0)",30.0,"(245.0, 152.7)",91.1,23267,0.93,Both boundaries detected,Successful segmentation
+00790_Img_24_1_3.jpg,Yes,Yes,"(250.0, 142.0)",30.0,"(246.7, 159.9)",82.1,18736,0.75,Partially occluded,Partially segmented (eyelid occluded)
+00791_Img_24_1_4.jpg,Yes,Yes,"(250.0, 148.0)",29.0,"(249.4, 152.1)",91.0,23454,0.93,Both boundaries detected,Successful segmentation
+00793_Img_240_1_1.jpg,Yes,Yes,"(240.0, 160.0)",24.0,"(234.1, 167.2)",92.1,24940,1.00,Both boundaries detected,Successful segmentation
+00796_Img_240_1_4.jpg,Yes,Yes,"(238.0, 180.0)",22.0,"(232.1, 185.4)",92.9,25711,1.00,Both boundaries detected,Successful segmentation
+00797_Img_240_1_5.jpg,Yes,Yes,"(254.0, 164.0)",24.0,"(246.8, 169.5)",94.0,26048,1.00,Both boundaries detected,Successful segmentation
+00798_Img_241_1_1.jpg,Yes,Yes,"(242.0, 162.0)",30.0,"(237.2, 165.4)",92.1,23827,0.95,Both boundaries detected,Successful segmentation
+00799_Img_241_1_2.jpg,Yes,Yes,"(240.0, 156.0)",30.0,"(235.9, 164.0)",88.2,21776,0.89,Both boundaries detected,Successful segmentation
+00802_Img_241_1_5.jpg,Yes,Yes,"(235.0, 169.0)",30.0,"(236.9, 192.8)",63.3,11572,0.74,Partially occluded,Partially segmented (eyelid occluded)
+00803_Img_25_1_1.jpg,Yes,Yes,"(230.0, 154.0)",27.0,"(227.1, 150.6)",94.2,25610,1.00,Both boundaries detected,Successful segmentation
+00804_Img_25_1_2.jpg,Yes,Yes,"(228.0, 152.0)",25.0,"(223.5, 149.3)",92.7,25044,1.00,Both boundaries detected,Successful segmentation
+00805_Img_25_1_3.jpg,Yes,Yes,"(216.0, 148.0)",28.0,"(213.5, 148.0)",96.4,26780,1.00,Both boundaries detected,Successful segmentation
+00806_Img_25_1_4.jpg,Yes,Yes,"(210.0, 142.0)",27.0,"(203.9, 139.8)",90.2,23276,1.00,Both boundaries detected,Successful segmentation
+00807_Img_25_1_5.jpg,Yes,Yes,"(210.0, 136.0)",26.0,"(206.1, 136.4)",92.9,24983,1.00,Both boundaries detected,Successful segmentation
+00808_Img_26_1_1.jpg,Yes,Yes,"(230.0, 168.0)",28.0,"(226.5, 170.0)",89.4,22745,1.00,Both boundaries detected,Successful segmentation
+00810_Img_26_1_3.jpg,Yes,Yes,"(224.0, 182.0)",28.0,"(218.4, 187.2)",87.8,21906,0.96,Both boundaries detected,Successful segmentation
+00815_Img_27_1_3.jpg,Yes,Yes,"(256.0, 144.0)",27.0,"(256.3, 145.4)",96.4,26891,1.00,Both boundaries detected,Successful segmentation
+00818_Img_28_1_1.jpg,Yes,Yes,"(249.0, 157.0)",26.0,"(246.5, 168.7)",76.3,16827,0.73,Partially occluded,Partially segmented (eyelid occluded)
+00823_Img_29_1_1.jpg,Yes,Yes,"(226.0, 160.0)",27.0,"(223.4, 168.8)",95.3,26340,1.00,Both boundaries detected,Successful segmentation
+00824_Img_29_1_2.jpg,Yes,Yes,"(238.0, 162.0)",24.0,"(234.4, 162.0)",97.1,27819,1.00,Both boundaries detected,Successful segmentation
+00826_Img_29_1_4.jpg,Yes,Yes,"(238.0, 148.0)",26.0,"(235.8, 155.4)",95.5,26549,1.00,Both boundaries detected,Successful segmentation
+00827_Img_29_1_5.jpg,Yes,Yes,"(242.0, 148.0)",25.0,"(239.9, 150.3)",95.2,26539,1.00,Both boundaries detected,Successful segmentation
+00828_Img_3_1_1.jpg,Yes,Yes,"(255.0, 159.0)",29.0,"(250.2, 164.8)",92.8,24435,1.00,Both boundaries detected,Successful segmentation
+00833_Img_30_1_1.jpg,Yes,Yes,"(239.0, 161.0)",30.0,"(236.5, 164.6)",94.5,25239,0.99,Both boundaries detected,Successful segmentation
+00838_Img_31_1_1.jpg,Yes,Yes,"(254.0, 144.0)",30.0,"(247.8, 150.5)",87.2,21070,1.00,Both boundaries detected,Successful segmentation
+00841_Img_31_1_4.jpg,Yes,Yes,"(236.0, 134.0)",30.0,"(229.0, 138.5)",85.6,20245,0.96,Both boundaries detected,Successful segmentation
+00843_Img_32_1_1.jpg,Yes,Yes,"(257.0, 153.0)",26.0,"(253.8, 159.1)",90.2,23455,1.00,Both boundaries detected,Successful segmentation
+00844_Img_32_1_2.jpg,Yes,Yes,"(255.0, 159.0)",27.0,"(250.9, 163.9)",89.5,22913,1.00,Both boundaries detected,Successful segmentation
+00845_Img_32_1_3.jpg,Yes,Yes,"(258.0, 168.0)",27.0,"(253.9, 169.4)",89.5,22886,1.00,Both boundaries detected,Successful segmentation
+00846_Img_32_1_4.jpg,Yes,Yes,"(262.0, 164.0)",28.0,"(266.9, 175.1)",66.9,11746,0.80,Partially occluded,Partially segmented (eyelid occluded)
+00847_Img_32_1_5.jpg,Yes,Yes,"(266.0, 178.0)",27.0,"(261.8, 184.5)",89.2,22705,1.00,Both boundaries detected,Successful segmentation
+00848_Img_33_1_1.jpg,Yes,Yes,"(255.0, 177.0)",33.0,"(253.3, 179.9)",84.6,19096,0.98,Both boundaries detected,Successful segmentation
+00850_Img_33_1_3.jpg,Yes,Yes,"(269.0, 177.0)",35.0,"(265.8, 176.1)",86.0,19406,1.00,Both boundaries detected,Successful segmentation
+00852_Img_33_1_5.jpg,Yes,Yes,"(284.0, 170.0)",37.0,"(274.3, 175.9)",89.5,20862,1.00,Both boundaries detected,Successful segmentation
+00853_Img_34_1_1.jpg,Yes,Yes,"(258.0, 144.0)",27.0,"(252.8, 152.1)",88.7,22497,1.00,Both boundaries detected,Successful segmentation
+00856_Img_34_1_4.jpg,Yes,Yes,"(266.0, 132.0)",26.0,"(263.9, 143.2)",93.8,25573,0.99,Both boundaries detected,Successful segmentation
+00858_Img_35_1_1.jpg,Yes,Yes,"(244.0, 160.0)",35.0,"(241.1, 160.8)",91.0,22166,1.00,Both boundaries detected,Successful segmentation
+00859_Img_35_1_2.jpg,Yes,Yes,"(250.0, 156.0)",35.0,"(246.4, 158.0)",92.2,22885,1.00,Both boundaries detected,Successful segmentation
+00861_Img_35_1_4.jpg,Yes,Yes,"(239.0, 169.0)",21.0,"(240.0, 169.1)",91.9,25185,1.00,Both boundaries detected,Successful segmentation
+00863_Img_36_1_1.jpg,Yes,Yes,"(230.0, 162.0)",24.0,"(226.7, 163.3)",89.4,23347,1.00,Both boundaries detected,Successful segmentation
+00868_Img_37_1_1.jpg,Yes,Yes,"(235.0, 157.0)",29.0,"(229.0, 157.2)",98.0,27559,1.00,Both boundaries detected,Successful segmentation
+00869_Img_37_1_2.jpg,Yes,Yes,"(228.0, 144.0)",31.0,"(224.8, 165.3)",81.8,18317,0.79,Partially occluded,Partially segmented (eyelid occluded)
+00870_Img_37_1_3.jpg,Yes,Yes,"(232.0, 156.0)",30.0,"(228.9, 163.2)",96.4,26345,1.00,Both boundaries detected,Successful segmentation
+00872_Img_37_1_5.jpg,Yes,Yes,"(107.0, 160.0)",24.0,"(102.6, 178.7)",51.5,7565,0.83,Partially occluded,Partially segmented (eyelid occluded)
+00873_Img_38_1_1.jpg,Yes,Yes,"(246.0, 150.0)",24.0,"(237.8, 163.4)",84.2,20713,0.86,Both boundaries detected,Successful segmentation
+00874_Img_38_1_2.jpg,Yes,Yes,"(237.0, 173.0)",27.0,"(230.5, 179.0)",88.1,22174,0.94,Both boundaries detected,Successful segmentation
+00878_Img_39_1_1.jpg,Yes,Yes,"(237.0, 147.0)",30.0,"(235.8, 153.3)",95.5,25820,1.00,Both boundaries detected,Successful segmentation
+00882_Img_39_1_5.jpg,Yes,Yes,"(235.0, 145.0)",31.0,"(232.1, 152.2)",95.9,25898,1.00,Both boundaries detected,Successful segmentation
+00883_Img_4_1_1.jpg,Yes,Yes,"(251.0, 139.0)",19.0,"(248.5, 162.3)",72.0,15769,0.65,Partially occluded,Partially segmented (eyelid occluded)
+00884_Img_4_1_2.jpg,Yes,Yes,"(254.0, 154.0)",30.0,"(252.8, 163.6)",88.3,21828,0.95,Partially occluded,Partially segmented (eyelid occluded)
+00888_Img_40_1_1.jpg,Yes,Yes,"(246.0, 158.0)",33.0,"(240.5, 157.1)",87.2,20499,1.00,Both boundaries detected,Successful segmentation
+00890_Img_40_1_3.jpg,Yes,Yes,"(262.0, 146.0)",28.0,"(255.6, 161.4)",80.7,18226,0.82,Partially occluded,Partially segmented (eyelid occluded)
+00891_Img_40_1_4.jpg,Yes,Yes,"(274.0, 150.0)",32.0,"(269.4, 149.0)",84.2,19073,1.00,Both boundaries detected,Successful segmentation
+00892_Img_40_1_5.jpg,Yes,Yes,"(208.0, 156.0)",16.0,"(209.6, 170.4)",47.1,6382,0.70,Partially occluded,Partially segmented (eyelid occluded)
+00893_Img_41_1_1.jpg,Yes,Yes,"(242.0, 160.0)",28.0,"(235.7, 178.9)",88.3,22343,0.88,Both boundaries detected,Successful segmentation
+00894_Img_41_1_2.jpg,Yes,Yes,"(240.0, 164.0)",29.0,"(234.7, 191.5)",83.6,19905,0.79,Partially occluded,Partially segmented (eyelid occluded)
+00895_Img_41_1_3.jpg,Yes,Yes,"(242.0, 172.0)",28.0,"(234.2, 188.6)",90.1,23316,0.92,Both boundaries detected,Successful segmentation
+00898_Img_42_1_1.jpg,Yes,Yes,"(238.0, 164.0)",29.0,"(234.7, 168.9)",95.7,26175,1.00,Both boundaries detected,Successful segmentation
+00901_Img_42_1_4.jpg,Yes,Yes,"(234.0, 148.0)",27.0,"(231.1, 154.9)",96.3,26859,1.00,Both boundaries detected,Successful segmentation
+00903_Img_43_1_1.jpg,Yes,Yes,"(240.0, 170.0)",32.0,"(238.5, 180.2)",90.8,22868,0.97,Both boundaries detected,Successful segmentation
+00904_Img_43_1_2.jpg,Yes,Yes,"(238.0, 158.0)",30.0,"(231.4, 169.8)",87.0,21121,0.90,Both boundaries detected,Successful segmentation
+00905_Img_43_1_3.jpg,Yes,Yes,"(236.0, 148.0)",31.0,"(233.0, 148.7)",95.9,25948,1.00,Both boundaries detected,Successful segmentation
+00906_Img_43_1_4.jpg,Yes,Yes,"(247.0, 153.0)",32.0,"(245.7, 152.7)",94.2,24673,1.00,Both boundaries detected,Successful segmentation
+00907_Img_43_1_5.jpg,Yes,Yes,"(234.0, 154.0)",30.0,"(228.5, 165.7)",88.6,22034,0.90,Both boundaries detected,Successful segmentation
+00908_Img_44_1_1.jpg,Yes,Yes,"(254.0, 176.0)",23.0,"(252.3, 178.1)",96.8,27808,1.00,Both boundaries detected,Successful segmentation
+00910_Img_44_1_3.jpg,Yes,Yes,"(258.0, 164.0)",25.0,"(254.7, 168.0)",96.1,27063,1.00,Both boundaries detected,Successful segmentation
+00913_Img_45_1_1.jpg,Yes,Yes,"(244.0, 142.0)",29.0,"(243.0, 144.3)",92.3,24126,1.00,Both boundaries detected,Successful segmentation
+00914_Img_45_1_2.jpg,Yes,Yes,"(250.0, 146.0)",29.0,"(248.0, 148.8)",92.1,24007,1.00,Both boundaries detected,Successful segmentation
+00918_Img_46_1_1.jpg,Yes,Yes,"(247.0, 165.0)",30.0,"(246.6, 164.2)",93.0,24338,1.00,Both boundaries detected,Successful segmentation
+00919_Img_46_1_2.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00920_Img_46_1_3.jpg,Yes,Yes,"(153.0, 157.0)",15.0,"(162.7, 170.4)",70.2,14875,0.86,Both boundaries detected,Successful segmentation
+00923_Img_46_1_6.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00924_Img_47_1_1.jpg,Yes,Yes,"(238.0, 156.0)",30.0,"(233.9, 157.1)",92.4,23980,1.00,Both boundaries detected,Successful segmentation
+00925_Img_47_1_2.jpg,Yes,Yes,"(236.0, 154.0)",31.0,"(234.3, 162.9)",97.2,26658,1.00,Both boundaries detected,Successful segmentation
+00927_Img_47_1_4.jpg,Yes,Yes,"(216.0, 156.0)",31.0,"(214.2, 160.6)",96.1,26008,1.00,Both boundaries detected,Successful segmentation
+00928_Img_47_1_5.jpg,Yes,Yes,"(208.0, 154.0)",8.0,"(208.1, 161.7)",25.0,1806,0.74,Both boundaries detected,Partially segmented (eyelid occluded)
+00929_Img_48_1_1.jpg,Yes,Yes,"(240.0, 152.0)",24.0,"(235.3, 155.2)",89.5,23391,1.00,Both boundaries detected,Successful segmentation
+00930_Img_48_1_2.jpg,Yes,Yes,"(230.0, 156.0)",24.0,"(228.7, 163.5)",92.2,24977,0.96,Both boundaries detected,Successful segmentation
+00931_Img_48_1_3.jpg,Yes,Yes,"(210.0, 168.0)",23.0,"(206.8, 174.0)",87.4,22400,1.00,Both boundaries detected,Successful segmentation
+00932_Img_48_1_4.jpg,Yes,Yes,"(234.0, 156.0)",23.0,"(229.4, 163.2)",85.7,21479,1.00,Both boundaries detected,Successful segmentation
+00934_Img_49_1_1.jpg,Yes,Yes,"(234.0, 144.0)",30.0,"(230.6, 152.7)",91.9,23729,1.00,Both boundaries detected,Successful segmentation
+00939_Img_5_1_1.jpg,Yes,Yes,"(246.0, 158.0)",32.0,"(243.5, 157.6)",87.1,20599,1.00,Both boundaries detected,Successful segmentation
+00944_Img_50_1_1.jpg,Yes,Yes,"(226.0, 154.0)",26.0,"(220.8, 159.7)",90.1,23392,1.00,Both boundaries detected,Successful segmentation
+00947_Img_50_1_4.jpg,Yes,Yes,"(240.0, 168.0)",19.0,"(234.0, 162.3)",87.2,22846,0.98,Both boundaries detected,Successful segmentation
+00949_Img_51_1_1.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00952_Img_51_1_4.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+00953_Img_51_1_5.jpg,Yes,Yes,"(240.0, 152.0)",31.0,"(235.5, 152.5)",96.2,26078,1.00,Both boundaries detected,Successful segmentation
+00954_Img_52_1_1.jpg,Yes,Yes,"(242.0, 146.0)",32.0,"(234.1, 154.4)",90.1,22300,1.00,Both boundaries detected,Successful segmentation
+00959_Img_53_1_1.jpg,Yes,Yes,"(241.0, 161.0)",31.0,"(238.0, 162.2)",90.9,22960,1.00,Both boundaries detected,Successful segmentation
+00961_Img_53_1_3.jpg,Yes,Yes,"(228.0, 148.0)",26.0,"(223.7, 153.2)",91.8,24382,1.00,Both boundaries detected,Successful segmentation
+00964_Img_54_1_1.jpg,Yes,Yes,"(224.0, 144.0)",28.0,"(221.6, 155.2)",89.0,22515,1.00,Both boundaries detected,Successful segmentation
+00967_Img_54_1_4.jpg,Yes,Yes,"(223.0, 145.0)",28.0,"(219.7, 168.3)",79.1,17620,0.77,Partially occluded,Partially segmented (eyelid occluded)
+00968_Img_54_1_5.jpg,Yes,Yes,"(224.0, 150.0)",28.0,"(220.8, 162.7)",86.5,21232,0.95,Both boundaries detected,Successful segmentation
+00969_Img_55_1_1.jpg,Yes,Yes,"(204.0, 174.0)",23.0,"(196.1, 177.2)",66.5,12251,1.00,Uncertain detection,Uncertain segmentation
+00973_Img_55_1_5.jpg,Yes,Yes,"(211.0, 173.0)",22.0,"(204.0, 180.8)",66.9,12565,1.00,Uncertain detection,Uncertain segmentation
+00974_Img_56_1_1.jpg,Yes,Yes,"(247.0, 157.0)",26.0,"(243.7, 157.0)",93.7,25493,1.00,Both boundaries detected,Successful segmentation
+00976_Img_56_1_3.jpg,Yes,Yes,"(239.0, 149.0)",27.0,"(234.4, 147.4)",92.9,24877,1.00,Both boundaries detected,Successful segmentation
+00978_Img_56_1_5.jpg,Yes,Yes,"(243.0, 157.0)",25.0,"(239.2, 156.0)",93.3,25369,1.00,Both boundaries detected,Successful segmentation
+00979_Img_57_1_1.jpg,Yes,Yes,"(236.0, 158.0)",20.0,"(235.5, 161.1)",92.0,25324,1.00,Both boundaries detected,Successful segmentation
+00980_Img_57_1_2.jpg,Yes,Yes,"(318.0, 228.0)",19.0,"(322.0, 238.4)",39.3,4426,0.71,Partially occluded,Uncertain segmentation
+00981_Img_57_1_3.jpg,Yes,Yes,"(242.0, 146.0)",20.0,"(242.6, 151.3)",92.4,25583,1.00,Both boundaries detected,Successful segmentation
+00983_Img_57_1_5.jpg,Yes,Yes,"(234.0, 138.0)",24.0,"(235.4, 138.8)",96.0,27136,1.00,Both boundaries detected,Successful segmentation
+00984_Img_58_1_1.jpg,Yes,Yes,"(256.0, 156.0)",26.0,"(251.6, 160.3)",96.2,26989,1.00,Both boundaries detected,Successful segmentation
+00989_Img_59_1_1.jpg,Yes,Yes,"(252.0, 156.0)",29.0,"(250.7, 154.7)",98.2,27675,1.00,Both boundaries detected,Successful segmentation
+00994_Img_6_1_1.jpg,Yes,Yes,"(236.0, 158.0)",21.0,"(232.1, 164.7)",96.7,28017,1.00,Both boundaries detected,Successful segmentation
+00999_Img_60_1_1.jpg,Yes,Yes,"(244.0, 162.0)",36.0,"(245.0, 175.1)",84.0,18245,0.90,Both boundaries detected,Successful segmentation
+01000_Img_60_1_2.jpg,Yes,Yes,"(194.0, 104.0)",41.0,"(200.1, 127.8)",76.4,15963,0.84,Partially occluded,Partially segmented (eyelid occluded)
+01003_Img_60_1_5.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+01004_Img_61_1_1.jpg,Yes,Yes,"(244.0, 160.0)",27.0,"(240.9, 165.9)",94.4,25820,1.00,Both boundaries detected,Successful segmentation
+01005_Img_61_1_2.jpg,Yes,Yes,"(254.0, 166.0)",29.0,"(251.8, 177.8)",90.8,23541,0.93,Both boundaries detected,Successful segmentation
+01006_Img_61_1_3.jpg,Yes,Yes,"(268.0, 166.0)",29.0,"(264.7, 166.9)",97.8,27439,1.00,Both boundaries detected,Successful segmentation
+01007_Img_61_1_4.jpg,Yes,Yes,"(270.0, 168.0)",29.0,"(268.0, 176.3)",93.8,25088,1.00,Both boundaries detected,Successful segmentation
+01008_Img_61_1_5.jpg,Yes,Yes,"(288.0, 168.0)",31.0,"(285.1, 169.2)",97.0,26569,1.00,Both boundaries detected,Successful segmentation
+01009_Img_62_1_1.jpg,Yes,Yes,"(229.0, 173.0)",36.0,"(223.7, 176.0)",92.4,22781,1.00,Both boundaries detected,Successful segmentation
+01014_Img_63_1_1.jpg,Yes,Yes,"(253.0, 169.0)",30.0,"(246.4, 173.9)",94.2,25084,1.00,Both boundaries detected,Successful segmentation
+01019_Img_64_1_1.jpg,Yes,Yes,"(256.0, 172.0)",24.0,"(250.1, 170.0)",89.3,23344,0.99,Both boundaries detected,Successful segmentation
+01021_Img_64_1_3.jpg,Yes,Yes,"(258.0, 186.0)",24.0,"(252.9, 198.2)",85.6,21438,0.87,Both boundaries detected,Successful segmentation
+01023_Img_64_1_5.jpg,Yes,Yes,"(253.0, 189.0)",24.0,"(249.7, 192.2)",90.1,23727,1.00,Both boundaries detected,Successful segmentation
+01024_Img_65_1_1.jpg,Yes,Yes,"(248.0, 162.0)",24.0,"(243.0, 166.7)",94.5,26338,1.00,Both boundaries detected,Successful segmentation
+01027_Img_65_1_4.jpg,Yes,Yes,"(253.0, 161.0)",26.0,"(249.0, 161.7)",96.2,26974,1.00,Both boundaries detected,Successful segmentation
+01029_Img_66_1_1.jpg,Yes,Yes,"(224.0, 148.0)",31.0,"(218.5, 152.4)",89.8,22389,1.00,Both boundaries detected,Successful segmentation
+01031_Img_66_1_3.jpg,Yes,Yes,"(228.0, 146.0)",29.0,"(221.4, 151.7)",89.6,22616,1.00,Both boundaries detected,Successful segmentation
+01033_Img_66_1_5.jpg,Yes,Yes,"(234.0, 148.0)",29.0,"(227.7, 151.8)",89.7,22706,1.00,Both boundaries detected,Successful segmentation
+01034_Img_67_1_1.jpg,Yes,Yes,"(257.0, 169.0)",29.0,"(252.4, 177.7)",94.2,25222,1.00,Both boundaries detected,Successful segmentation
+01035_Img_67_1_2.jpg,Yes,Yes,"(252.0, 170.0)",28.0,"(250.4, 176.2)",96.5,26824,1.00,Both boundaries detected,Successful segmentation
+01037_Img_67_1_4.jpg,Yes,Yes,"(268.0, 164.0)",30.0,"(265.0, 166.7)",91.9,23784,0.95,Both boundaries detected,Successful segmentation
+01039_Img_68_1_1.jpg,Yes,Yes,"(218.0, 150.0)",24.0,"(215.0, 156.1)",91.0,24243,1.00,Both boundaries detected,Successful segmentation
+01042_Img_68_1_4.jpg,Yes,Yes,"(208.0, 154.0)",25.0,"(202.3, 158.2)",92.9,25155,1.00,Both boundaries detected,Successful segmentation
+01044_Img_69_1_1.jpg,Yes,Yes,"(252.0, 152.0)",27.0,"(250.0, 157.1)",89.1,22673,1.00,Both boundaries detected,Successful segmentation
+01049_Img_7_1_1.jpg,Yes,Yes,"(244.0, 152.0)",23.0,"(240.1, 161.2)",91.7,24880,0.99,Both boundaries detected,Successful segmentation
+01053_Img_7_1_5.jpg,Yes,Yes,"(228.0, 162.0)",24.0,"(223.4, 168.9)",92.1,24945,1.00,Both boundaries detected,Successful segmentation
+01054_Img_70_1_1.jpg,Yes,Yes,"(238.0, 146.0)",24.0,"(232.4, 153.4)",86.8,21982,1.00,Both boundaries detected,Successful segmentation
+01056_Img_70_1_3.jpg,Yes,Yes,"(248.0, 138.0)",25.0,"(241.9, 150.8)",85.5,21231,0.93,Partially occluded,Partially segmented (eyelid occluded)
+01059_Img_71_1_1.jpg,Yes,Yes,"(235.0, 155.0)",31.0,"(233.8, 156.5)",89.0,21923,0.94,Both boundaries detected,Successful segmentation
+01063_Img_71_1_5.jpg,Yes,Yes,"(247.0, 149.0)",29.0,"(245.6, 145.9)",90.2,22943,0.99,Both boundaries detected,Successful segmentation
+01064_Img_72_1_1.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+01069_Img_73_1_1.jpg,Yes,Yes,"(236.0, 170.0)",24.0,"(231.9, 177.8)",93.5,25650,1.00,Both boundaries detected,Successful segmentation
+01072_Img_73_1_4.jpg,Yes,Yes,"(224.0, 164.0)",25.0,"(220.8, 168.9)",93.0,25248,1.00,Both boundaries detected,Successful segmentation
+01074_Img_74_1_1.jpg,Yes,Yes,"(254.0, 154.0)",24.0,"(255.1, 161.6)",96.2,27292,1.00,Both boundaries detected,Successful segmentation
+01075_Img_74_1_2.jpg,Yes,Yes,"(252.0, 156.0)",25.0,"(253.2, 163.0)",95.6,26776,1.00,Both boundaries detected,Successful segmentation
+01076_Img_74_1_3.jpg,Yes,Yes,"(246.0, 160.0)",24.0,"(245.9, 167.3)",95.8,27042,1.00,Both boundaries detected,Successful segmentation
+01077_Img_74_1_4.jpg,Yes,Yes,"(248.0, 156.0)",23.0,"(248.0, 164.1)",96.1,27375,1.00,Both boundaries detected,Successful segmentation
+01079_Img_75_1_1.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+01083_Img_75_1_5.jpg,Yes,Yes,"(260.0, 162.0)",26.0,"(251.6, 162.7)",95.1,26304,1.00,Both boundaries detected,Successful segmentation
+01084_Img_76_1_1.jpg,Yes,Yes,"(236.0, 154.0)",30.0,"(232.2, 157.5)",95.1,25631,1.00,Both boundaries detected,Successful segmentation
+01089_Img_77_1_1.jpg,Yes,Yes,"(224.0, 150.0)",32.0,"(219.1, 162.5)",90.1,22282,1.00,Both boundaries detected,Successful segmentation
+01094_Img_78_1_1.jpg,Yes,Yes,"(248.0, 162.0)",20.0,"(246.3, 164.6)",91.1,24835,0.95,Both boundaries detected,Successful segmentation
+01099_Img_79_1_1.jpg,Yes,Yes,"(245.0, 161.0)",23.0,"(242.4, 165.4)",92.8,25416,1.00,Both boundaries detected,Successful segmentation
+01104_Img_8_1_1.jpg,Yes,Yes,"(246.0, 168.0)",35.0,"(241.1, 167.8)",96.1,25156,1.00,Both boundaries detected,Successful segmentation
+01105_Img_8_1_2.jpg,Yes,Yes,"(242.0, 172.0)",34.0,"(237.3, 171.7)",96.1,25416,1.00,Both boundaries detected,Successful segmentation
+01108_Img_8_1_5.jpg,Yes,Yes,"(246.0, 168.0)",28.0,"(241.1, 170.6)",96.1,26543,1.00,Both boundaries detected,Successful segmentation
+01109_Img_80_1_1.jpg,Yes,Yes,"(261.0, 163.0)",26.0,"(258.3, 171.3)",82.4,19454,0.80,Both boundaries detected,Successful segmentation
+01112_Img_80_1_4.jpg,Yes,Yes,"(278.0, 180.0)",25.0,"(276.2, 191.6)",81.9,19291,0.81,Both boundaries detected,Successful segmentation
+01114_Img_81_1_1.jpg,Yes,Yes,"(246.0, 154.0)",23.0,"(241.3, 155.9)",93.6,25863,1.00,Both boundaries detected,Successful segmentation
+01115_Img_81_1_2.jpg,Yes,Yes,"(236.0, 152.0)",25.0,"(232.9, 155.2)",93.9,25778,1.00,Both boundaries detected,Successful segmentation
+01117_Img_81_1_4.jpg,Yes,Yes,"(232.0, 150.0)",23.0,"(227.6, 155.9)",92.7,25355,1.00,Both boundaries detected,Successful segmentation
+01119_Img_82_1_1.jpg,Yes,Yes,"(254.0, 170.0)",21.0,"(251.0, 169.7)",94.3,26586,1.00,Both boundaries detected,Successful segmentation
+01122_Img_82_1_4.jpg,Yes,Yes,"(256.0, 164.0)",30.0,"(253.2, 175.1)",91.6,23513,1.00,Both boundaries detected,Successful segmentation
+01123_Img_82_1_5.jpg,Yes,Yes,"(256.0, 170.0)",22.0,"(252.8, 169.9)",94.9,26778,1.00,Both boundaries detected,Successful segmentation
+01124_Img_83_1_1.jpg,Yes,Yes,"(240.0, 172.0)",30.0,"(239.0, 174.3)",96.9,26686,1.00,Both boundaries detected,Successful segmentation
+01125_Img_83_1_2.jpg,Yes,Yes,"(244.0, 168.0)",33.0,"(247.5, 177.5)",96.4,25772,1.00,Both boundaries detected,Successful segmentation
+01129_Img_84_1_1.jpg,Yes,Yes,"(266.0, 176.0)",35.0,"(260.5, 175.0)",93.2,23446,1.00,Both boundaries detected,Successful segmentation
+01132_Img_84_1_4.jpg,Yes,Yes,"(266.0, 168.0)",32.0,"(263.0, 196.3)",78.5,18272,0.76,Partially occluded,Partially segmented (eyelid occluded)
+01133_Img_84_1_5.jpg,Yes,Yes,"(264.0, 180.0)",32.0,"(257.8, 187.5)",96.3,25924,1.00,Both boundaries detected,Successful segmentation
+01134_Img_85_1_1.jpg,Yes,Yes,"(226.0, 164.0)",27.0,"(222.9, 163.9)",96.8,27156,1.00,Both boundaries detected,Successful segmentation
+01137_Img_85_1_4.jpg,Yes,Yes,"(226.0, 162.0)",28.0,"(221.7, 167.6)",96.3,26649,1.00,Both boundaries detected,Successful segmentation
+01139_Img_86_1_1.jpg,Yes,Yes,"(244.0, 160.0)",36.0,"(235.8, 164.4)",86.2,19365,0.93,Both boundaries detected,Successful segmentation
+01140_Img_86_1_2.jpg,Yes,Yes,"(238.0, 166.0)",30.0,"(235.6, 174.7)",76.3,15679,0.84,Both boundaries detected,Successful segmentation
+01141_Img_86_1_3.jpg,Yes,Yes,"(320.0, 132.0)",28.0,"(316.9, 134.5)",84.9,20283,0.99,Both boundaries detected,Successful segmentation
+01142_Img_86_1_4.jpg,Yes,Yes,"(257.0, 151.0)",28.0,"(255.2, 150.2)",90.1,23083,0.95,Both boundaries detected,Successful segmentation
+01144_Img_87_1_1.jpg,Yes,Yes,"(248.0, 160.0)",28.0,"(243.9, 165.2)",97.2,27255,1.00,Both boundaries detected,Successful segmentation
+01145_Img_87_1_2.jpg,Yes,Yes,"(248.0, 152.0)",29.0,"(245.1, 157.0)",98.3,27754,1.00,Both boundaries detected,Successful segmentation
+01146_Img_87_1_3.jpg,Yes,Yes,"(248.0, 144.0)",30.0,"(244.4, 144.0)",96.1,26217,1.00,Both boundaries detected,Successful segmentation
+01147_Img_87_1_4.jpg,Yes,Yes,"(258.0, 144.0)",28.0,"(256.2, 145.0)",98.0,27717,1.00,Both boundaries detected,Successful segmentation
+01148_Img_87_1_5.jpg,Yes,Yes,"(264.0, 128.0)",27.0,"(262.1, 132.6)",95.9,26608,1.00,Both boundaries detected,Successful segmentation
+01149_Img_88_1_1.jpg,Yes,Yes,"(232.0, 150.0)",25.0,"(229.1, 150.6)",93.2,25340,1.00,Both boundaries detected,Successful segmentation
+01151_Img_88_1_3.jpg,Yes,Yes,"(240.0, 150.0)",25.0,"(237.2, 151.0)",93.4,25428,1.00,Both boundaries detected,Successful segmentation
+01152_Img_88_1_4.jpg,Yes,Yes,"(238.0, 144.0)",25.0,"(235.5, 145.3)",92.5,24949,1.00,Both boundaries detected,Successful segmentation
+01154_Img_89_1_1.jpg,Yes,Yes,"(252.0, 168.0)",26.0,"(246.6, 175.6)",92.0,24450,1.00,Both boundaries detected,Successful segmentation
+01159_Img_9_1_1.jpg,Yes,Yes,"(256.0, 164.0)",30.0,"(249.0, 166.9)",90.6,23002,1.00,Both boundaries detected,Successful segmentation
+01164_Img_90_1_1.jpg,Yes,Yes,"(236.0, 156.0)",29.0,"(233.9, 162.5)",93.3,24714,1.00,Both boundaries detected,Successful segmentation
+01165_Img_90_1_2.jpg,Yes,Yes,"(234.0, 152.0)",31.0,"(231.4, 155.0)",93.2,24274,1.00,Both boundaries detected,Successful segmentation
+01166_Img_90_1_3.jpg,Yes,Yes,"(234.0, 140.0)",31.0,"(231.7, 144.4)",93.1,24236,1.00,Both boundaries detected,Successful segmentation
+01168_Img_90_1_5.jpg,Yes,Yes,"(214.0, 126.0)",30.0,"(211.2, 131.9)",92.7,24191,1.00,Both boundaries detected,Successful segmentation
+01169_Img_91_1_1.jpg,Yes,Yes,"(226.0, 148.0)",29.0,"(220.2, 148.6)",96.8,26802,1.00,Both boundaries detected,Successful segmentation
+01170_Img_91_1_2.jpg,Yes,Yes,"(220.0, 148.0)",28.0,"(213.5, 153.4)",95.9,26447,1.00,Both boundaries detected,Successful segmentation
+01171_Img_91_1_3.jpg,Yes,Yes,"(214.0, 152.0)",30.0,"(209.8, 161.9)",95.2,25629,1.00,Both boundaries detected,Successful segmentation
+01173_Img_91_1_5.jpg,Yes,Yes,"(206.0, 146.0)",27.0,"(200.5, 154.7)",96.7,27056,1.00,Both boundaries detected,Successful segmentation
+01174_Img_92_1_1.jpg,Yes,Yes,"(228.0, 160.0)",28.0,"(222.7, 167.5)",91.7,24137,0.95,Both boundaries detected,Successful segmentation
+01179_Img_93_1_1.jpg,Yes,Yes,"(249.0, 159.0)",29.0,"(245.4, 161.1)",95.7,26190,1.00,Both boundaries detected,Successful segmentation
+01184_Img_94_1_1.jpg,Yes,Yes,"(248.0, 164.0)",34.0,"(243.4, 164.2)",92.9,23486,1.00,Both boundaries detected,Successful segmentation
+01185_Img_94_1_2.jpg,Yes,Yes,"(228.0, 160.0)",30.0,"(224.6, 166.0)",94.4,25205,1.00,Both boundaries detected,Successful segmentation
+01186_Img_94_1_3.jpg,Yes,Yes,"(246.0, 164.0)",29.0,"(242.1, 167.8)",96.3,26496,1.00,Both boundaries detected,Successful segmentation
+01188_Img_94_1_5.jpg,Yes,Yes,"(229.0, 169.0)",31.0,"(225.1, 177.3)",92.1,23652,1.00,Both boundaries detected,Successful segmentation
+01189_Img_95_1_1.jpg,Yes,Yes,"(241.0, 161.0)",25.0,"(237.7, 167.4)",93.7,25645,1.00,Both boundaries detected,Successful segmentation
+01191_Img_95_1_3.jpg,Yes,Yes,"(241.0, 145.0)",26.0,"(237.0, 152.0)",93.9,25593,1.00,Both boundaries detected,Successful segmentation
+01192_Img_95_1_4.jpg,Yes,Yes,"(240.0, 132.0)",24.0,"(236.0, 140.0)",94.1,26046,1.00,Both boundaries detected,Successful segmentation
+01194_Img_96_1_1.jpg,Yes,Yes,"(236.0, 145.0)",8.0,"(236.0, 153.0)",24.7,1756,0.77,Partially occluded,Partially segmented (eyelid occluded)
+01197_Img_96_1_4.jpg,Yes,Yes,"(196.0, 98.0)",19.0,"(189.2, 116.5)",71.6,15105,0.85,Uncertain detection,Uncertain segmentation
+01199_Img_97_1_1.jpg,Yes,Yes,"(232.0, 154.0)",30.0,"(230.0, 159.9)",94.8,25471,1.00,Both boundaries detected,Successful segmentation
+01204_Img_98_1_1.jpg,Yes,Yes,"(237.0, 169.0)",25.0,"(236.3, 169.2)",83.5,19950,1.00,Both boundaries detected,Successful segmentation
+01205_Img_98_1_2.jpg,Yes,Yes,"(251.0, 161.0)",34.0,"(249.4, 164.5)",92.7,23367,1.00,Both boundaries detected,Successful segmentation
+01207_Img_98_1_4.jpg,Yes,Yes,"(256.0, 170.0)",32.0,"(256.2, 166.9)",91.9,23314,1.00,Both boundaries detected,Successful segmentation
+01209_Img_99_1_1.jpg,Yes,Yes,"(244.0, 164.0)",34.0,"(239.6, 165.2)",93.1,23608,1.00,Both boundaries detected,Successful segmentation
+01212_Img_99_1_4.jpg,Yes,Yes,"(236.0, 148.0)",33.0,"(232.3, 151.8)",93.1,23840,1.00,Both boundaries detected,Successful segmentation
+01214_Img_1_2_1.jpg,Yes,Yes,"(240.0, 160.0)",25.0,"(237.3, 162.5)",96.4,27227,1.00,Both boundaries detected,Successful segmentation
+01218_Img_1_2_5.jpg,Yes,Yes,"(242.0, 170.0)",25.0,"(239.3, 175.3)",95.6,26772,1.00,Both boundaries detected,Successful segmentation
+01219_Img_101_2_1.jpg,Yes,Yes,"(274.0, 144.0)",22.0,"(270.4, 145.6)",96.5,27759,1.00,Both boundaries detected,Successful segmentation
+01224_Img_105_2_1.jpg,Yes,Yes,"(269.0, 165.0)",29.0,"(265.9, 165.7)",93.4,24794,1.00,Both boundaries detected,Successful segmentation
+01229_Img_109_2_1.jpg,Yes,Yes,"(252.0, 180.0)",24.0,"(245.0, 183.4)",90.2,23797,0.99,Both boundaries detected,Successful segmentation
+01234_Img_11_2_1.jpg,Yes,Yes,"(240.0, 182.0)",29.0,"(238.1, 183.7)",97.6,27323,1.00,Both boundaries detected,Successful segmentation
+01238_Img_11_2_5.jpg,Yes,Yes,"(214.0, 180.0)",30.0,"(212.3, 183.6)",96.2,26268,1.00,Both boundaries detected,Successful segmentation
+01239_Img_110_2_1.jpg,Yes,Yes,"(226.0, 144.0)",22.0,"(224.2, 154.4)",88.3,23007,1.00,Both boundaries detected,Successful segmentation
+01244_Img_112_2_1.jpg,Yes,Yes,"(268.0, 152.0)",20.0,"(265.0, 158.5)",80.3,19033,1.00,Uncertain detection,Uncertain segmentation
+01249_Img_114_2_1.jpg,Yes,Yes,"(238.0, 146.0)",23.0,"(232.4, 167.3)",80.2,18855,0.80,Partially occluded,Partially segmented (eyelid occluded)
+01254_Img_115_2_1.jpg,Yes,Yes,"(246.0, 152.0)",21.0,"(243.9, 154.7)",96.8,28042,1.00,Both boundaries detected,Successful segmentation
+01258_Img_115_2_5.jpg,Yes,Yes,"(246.0, 112.0)",30.0,"(247.6, 141.3)",83.5,19470,0.78,Partially occluded,Partially segmented (eyelid occluded)
+01259_Img_116_2_1.jpg,Yes,Yes,"(222.0, 154.0)",23.0,"(216.8, 162.5)",92.0,24911,1.00,Both boundaries detected,Successful segmentation
+01262_Img_116_2_4.jpg,Yes,Yes,"(241.0, 141.0)",20.0,"(240.2, 144.7)",88.4,23339,1.00,Both boundaries detected,Successful segmentation
+01264_Img_118_2_1.jpg,Yes,Yes,"(256.0, 146.0)",21.0,"(259.8, 158.7)",81.9,19955,0.87,Partially occluded,Partially segmented (eyelid occluded)
+01266_Img_118_2_3.jpg,Yes,Yes,"(250.0, 150.0)",22.0,"(251.1, 150.3)",90.7,24324,1.00,Both boundaries detected,Successful segmentation
+01267_Img_118_2_4.jpg,Yes,Yes,"(257.0, 157.0)",19.0,"(252.0, 175.0)",86.1,22326,0.90,Both boundaries detected,Successful segmentation
+01269_Img_119_2_1.jpg,Yes,Yes,"(266.0, 160.0)",24.0,"(258.9, 160.5)",95.6,26979,1.00,Both boundaries detected,Successful segmentation
+01270_Img_119_2_2.jpg,Yes,Yes,"(352.0, 226.0)",25.0,"(347.9, 239.2)",56.7,8244,0.86,Partially occluded,Uncertain segmentation
+01271_Img_119_2_3.jpg,Yes,Yes,"(232.0, 142.0)",35.0,"(226.9, 151.1)",89.2,21354,0.91,Both boundaries detected,Successful segmentation
+01274_Img_12_2_1.jpg,Yes,Yes,"(247.0, 163.0)",25.0,"(244.7, 180.1)",81.3,19065,0.83,Both boundaries detected,Successful segmentation
+01279_Img_120_2_1.jpg,Yes,Yes,"(239.0, 181.0)",23.0,"(238.0, 171.3)",90.5,24157,0.92,Both boundaries detected,Successful segmentation
+01284_Img_123_2_1.jpg,Yes,Yes,"(258.0, 156.0)",25.0,"(258.0, 156.4)",89.9,23433,1.00,Both boundaries detected,Successful segmentation
+01289_Img_124_2_1.jpg,Yes,Yes,"(228.0, 154.0)",31.0,"(227.7, 159.0)",89.7,22307,1.00,Both boundaries detected,Successful segmentation
+01294_Img_13_2_1.jpg,Yes,Yes,"(228.0, 152.0)",28.0,"(227.0, 166.6)",78.8,17327,0.87,Partially occluded,Partially segmented (eyelid occluded)
+01299_Img_130_2_1.jpg,Yes,Yes,"(253.0, 169.0)",26.0,"(249.7, 173.5)",93.4,25322,1.00,Both boundaries detected,Successful segmentation
+01300_Img_130_2_2.jpg,Yes,Yes,"(264.0, 188.0)",11.0,"(263.2, 196.9)",24.1,1582,0.65,Partially occluded,Uncertain segmentation
+01301_Img_130_2_3.jpg,Yes,Yes,"(251.0, 157.0)",25.0,"(246.6, 160.4)",95.5,26778,1.00,Both boundaries detected,Successful segmentation
+01304_Img_131_2_1.jpg,Yes,Yes,"(242.0, 142.0)",26.0,"(242.7, 145.6)",96.1,26904,1.00,Both boundaries detected,Successful segmentation
+01309_Img_132_2_1.jpg,Yes,Yes,"(245.0, 177.0)",25.0,"(243.3, 184.8)",94.2,25954,1.00,Both boundaries detected,Successful segmentation
+01314_Img_135_2_1.jpg,Yes,Yes,"(254.0, 132.0)",24.0,"(252.5, 139.8)",89.4,23417,1.00,Both boundaries detected,Successful segmentation
+01319_Img_145_2_1.jpg,Yes,Yes,"(244.0, 162.0)",27.0,"(240.2, 167.8)",89.8,23027,1.00,Both boundaries detected,Successful segmentation
+01321_Img_145_2_3.jpg,Yes,Yes,"(228.0, 162.0)",27.0,"(226.0, 161.5)",88.7,22502,1.00,Both boundaries detected,Successful segmentation
+01324_Img_146_2_1.jpg,Yes,Yes,"(234.0, 156.0)",24.0,"(230.9, 161.4)",96.8,27646,1.00,Both boundaries detected,Successful segmentation
+01329_Img_15_2_1.jpg,Yes,Yes,"(237.0, 161.0)",28.0,"(232.9, 160.8)",96.7,26960,1.00,Both boundaries detected,Successful segmentation
+01332_Img_15_2_4.jpg,Yes,Yes,"(231.0, 149.0)",28.0,"(227.9, 157.7)",98.0,27723,1.00,Both boundaries detected,Successful segmentation
+01334_Img_16_2_1.jpg,Yes,Yes,"(242.0, 166.0)",24.0,"(238.9, 168.4)",90.3,23835,1.00,Both boundaries detected,Successful segmentation
+01335_Img_16_2_2.jpg,Yes,Yes,"(262.0, 170.0)",18.0,"(256.1, 170.2)",86.0,22210,1.00,Both boundaries detected,Successful segmentation
+01339_Img_170_2_1.jpg,Yes,Yes,"(250.0, 140.0)",38.0,"(245.7, 144.3)",95.6,24187,1.00,Both boundaries detected,Successful segmentation
+01340_Img_170_2_2.jpg,Yes,Yes,"(264.0, 162.0)",37.0,"(261.1, 166.5)",95.8,24531,1.00,Both boundaries detected,Successful segmentation
+01344_Img_172_2_1.jpg,Yes,Yes,"(268.0, 160.0)",27.0,"(265.9, 166.3)",89.0,22730,1.00,Both boundaries detected,Successful segmentation
+01349_Img_174_2_1.jpg,Yes,Yes,"(230.0, 146.0)",30.0,"(224.6, 168.5)",81.4,18343,0.76,Partially occluded,Partially segmented (eyelid occluded)
+01352_Img_174_2_4.jpg,Yes,Yes,"(204.0, 156.0)",31.0,"(199.6, 175.5)",82.6,18763,0.79,Both boundaries detected,Successful segmentation
+01353_Img_174_2_5.jpg,Yes,Yes,"(194.0, 160.0)",31.0,"(197.1, 177.2)",78.0,16516,0.69,Partially occluded,Partially segmented (eyelid occluded)
+01354_Img_175_2_1.jpg,Yes,Yes,"(236.0, 168.0)",26.0,"(231.1, 175.7)",91.9,24443,1.00,Both boundaries detected,Successful segmentation
+01357_Img_175_2_4.jpg,Yes,Yes,"(258.0, 168.0)",27.0,"(254.9, 173.9)",88.4,22263,0.99,Both boundaries detected,Successful segmentation
+01359_Img_176_2_1.jpg,Yes,Yes,"(234.0, 170.0)",33.0,"(230.8, 174.5)",92.3,23502,0.98,Both boundaries detected,Successful segmentation
+01360_Img_176_2_2.jpg,Yes,Yes,"(218.0, 192.0)",26.0,"(216.2, 212.1)",76.3,16654,0.73,Partially occluded,Partially segmented (eyelid occluded)
+01364_Img_18_2_1.jpg,Yes,Yes,"(240.0, 156.0)",26.0,"(241.1, 168.6)",84.1,20334,0.86,Both boundaries detected,Successful segmentation
+01367_Img_18_2_4.jpg,Yes,Yes,"(238.0, 184.0)",20.0,"(232.9, 208.7)",60.2,11228,0.67,Partially occluded,Partially segmented (eyelid occluded)
+01369_Img_18_2_6.jpg,Yes,Yes,"(236.0, 166.0)",26.0,"(235.1, 174.2)",90.4,23743,0.92,Both boundaries detected,Successful segmentation
+01370_Img_183_2_1.jpg,Yes,Yes,"(228.0, 152.0)",24.0,"(227.7, 161.1)",92.0,24819,1.00,Both boundaries detected,Successful segmentation
+01375_Img_189_2_1.jpg,Yes,Yes,"(254.0, 154.0)",29.0,"(252.5, 158.0)",90.5,23160,1.00,Both boundaries detected,Successful segmentation
+01380_Img_19_2_1.jpg,Yes,Yes,"(236.0, 168.0)",29.0,"(232.3, 171.9)",87.8,21588,1.00,Both boundaries detected,Successful segmentation
+01385_Img_191_2_1.jpg,Yes,Yes,"(240.0, 174.0)",30.0,"(237.1, 180.9)",88.9,22127,0.88,Both boundaries detected,Successful segmentation
+01390_Img_196_2_1.jpg,Yes,Yes,"(252.0, 150.0)",29.0,"(248.4, 167.7)",89.9,22926,0.93,Both boundaries detected,Successful segmentation
+01391_Img_196_2_2.jpg,Yes,Yes,"(252.0, 152.0)",27.0,"(248.6, 161.9)",95.0,26106,1.00,Both boundaries detected,Successful segmentation
+01392_Img_196_2_3.jpg,Yes,Yes,"(257.0, 163.0)",39.0,"(250.6, 163.5)",91.7,21656,0.98,Both boundaries detected,Successful segmentation
+01395_Img_197_2_1.jpg,Yes,Yes,"(248.0, 158.0)",23.0,"(243.2, 170.2)",80.8,18989,0.91,Both boundaries detected,Successful segmentation
+01400_Img_198_2_1.jpg,Yes,Yes,"(235.0, 157.0)",19.0,"(231.9, 164.2)",92.1,25503,1.00,Both boundaries detected,Successful segmentation
+01403_Img_198_2_4.jpg,Yes,Yes,"(212.0, 142.0)",21.0,"(211.0, 153.6)",92.7,25633,0.97,Both boundaries detected,Successful segmentation
+01405_Img_199_2_1.jpg,Yes,Yes,"(270.0, 142.0)",26.0,"(269.1, 142.9)",93.6,25381,1.00,Both boundaries detected,Successful segmentation
+01410_Img_2_2_1.jpg,Yes,Yes,"(229.0, 161.0)",27.0,"(223.8, 167.6)",91.0,23717,1.00,Both boundaries detected,Successful segmentation
+01413_Img_2_2_4.jpg,Yes,Yes,"(213.0, 177.0)",27.0,"(207.5, 183.1)",95.6,26402,1.00,Both boundaries detected,Successful segmentation
+01414_Img_2_2_5.jpg,Yes,Yes,"(219.0, 161.0)",28.0,"(213.9, 167.4)",95.8,26368,1.00,Both boundaries detected,Successful segmentation
+01415_Img_20_2_1.jpg,Yes,Yes,"(244.0, 164.0)",26.0,"(241.6, 161.3)",91.7,24308,1.00,Both boundaries detected,Successful segmentation
+01420_Img_200_2_1.jpg,Yes,Yes,"(216.0, 144.0)",20.0,"(212.8, 145.3)",91.6,25081,1.00,Both boundaries detected,Successful segmentation
+01423_Img_200_2_4.jpg,Yes,Yes,"(234.0, 148.0)",20.0,"(229.9, 150.8)",91.1,24798,1.00,Both boundaries detected,Successful segmentation
+01425_Img_201_2_1.jpg,Yes,Yes,"(272.0, 172.0)",23.0,"(264.2, 196.6)",79.5,18770,0.78,Partially occluded,Partially segmented (eyelid occluded)
+01427_Img_201_2_3.jpg,Yes,Yes,"(377.0, 199.0)",29.0,"(374.8, 216.8)",56.0,8694,0.81,Partially occluded,Partially segmented (eyelid occluded)
+01428_Img_201_2_4.jpg,Yes,Yes,"(252.0, 114.0)",21.0,"(246.5, 142.9)",76.4,17499,0.73,Partially occluded,Partially segmented (eyelid occluded)
+01430_Img_202_2_1.jpg,Yes,Yes,"(260.0, 150.0)",20.0,"(255.3, 152.7)",94.7,26939,1.00,Both boundaries detected,Successful segmentation
+01435_Img_203_2_1.jpg,Yes,Yes,"(252.0, 180.0)",19.0,"(246.6, 188.0)",91.4,25116,0.98,Both boundaries detected,Successful segmentation
+01440_Img_204_2_1.jpg,Yes,Yes,"(269.0, 171.0)",34.0,"(265.2, 180.4)",83.9,18698,0.84,Both boundaries detected,Successful segmentation
+01441_Img_204_2_2.jpg,Yes,Yes,"(280.0, 122.0)",25.0,"(274.2, 141.5)",78.4,17749,0.74,Both boundaries detected,Partially segmented (eyelid occluded)
+01442_Img_204_2_3.jpg,Yes,Yes,"(250.0, 180.0)",28.0,"(248.4, 195.9)",82.5,19175,0.86,Both boundaries detected,Successful segmentation
+01450_Img_206_2_1.jpg,Yes,Yes,"(250.0, 154.0)",21.0,"(246.5, 165.3)",91.8,25179,0.95,Both boundaries detected,Successful segmentation
+01455_Img_208_2_1.jpg,Yes,Yes,"(277.0, 157.0)",30.0,"(275.1, 160.1)",92.2,23893,1.00,Both boundaries detected,Successful segmentation
+01459_Img_208_2_5.jpg,Yes,Yes,"(255.0, 113.0)",31.0,"(252.0, 121.8)",53.7,6099,0.80,Both boundaries detected,Successful segmentation
+01460_Img_21_2_1.jpg,Yes,Yes,"(249.0, 163.0)",20.0,"(248.8, 168.2)",93.1,26121,0.98,Both boundaries detected,Successful segmentation
+01461_Img_21_2_2.jpg,Yes,Yes,"(237.0, 161.0)",25.0,"(233.4, 170.4)",87.3,22209,0.89,Both boundaries detected,Successful segmentation
+01465_Img_21_2_6.jpg,Yes,Yes,"(205.0, 179.0)",23.0,"(202.1, 181.4)",77.8,17393,1.00,Both boundaries detected,Successful segmentation
+01466_Img_211_2_1.jpg,Yes,Yes,"(265.0, 145.0)",19.0,"(262.8, 150.6)",89.7,24235,1.00,Both boundaries detected,Successful segmentation
+01471_Img_213_2_1.jpg,Yes,Yes,"(236.0, 148.0)",27.0,"(234.6, 155.6)",87.7,21963,1.00,Both boundaries detected,Successful segmentation
+01476_Img_218_2_1.jpg,Yes,Yes,"(262.0, 164.0)",31.0,"(258.4, 161.1)",91.7,23426,1.00,Both boundaries detected,Successful segmentation
+01477_Img_218_2_2.jpg,Yes,Yes,"(267.0, 145.0)",27.0,"(265.2, 149.8)",93.6,25242,1.00,Both boundaries detected,Successful segmentation
+01480_Img_218_2_5.jpg,Yes,Yes,"(253.0, 153.0)",27.0,"(250.6, 152.1)",95.9,26627,1.00,Both boundaries detected,Successful segmentation
+01481_Img_22_2_1.jpg,Yes,Yes,"(238.0, 164.0)",23.0,"(237.2, 171.4)",93.2,25653,1.00,Both boundaries detected,Successful segmentation
+01484_Img_22_2_4.jpg,Yes,Yes,"(244.0, 176.0)",24.0,"(243.4, 183.5)",93.3,25540,1.00,Both boundaries detected,Successful segmentation
+01486_Img_220_2_1.jpg,Yes,Yes,"(208.0, 160.0)",21.0,"(207.1, 165.4)",86.7,22712,0.86,Both boundaries detected,Successful segmentation
+01488_Img_220_2_3.jpg,Yes,Yes,"(207.0, 169.0)",19.0,"(204.0, 161.9)",92.5,25935,0.97,Both boundaries detected,Successful segmentation
+01491_Img_221_2_1.jpg,Yes,Yes,"(249.0, 183.0)",39.0,"(243.2, 184.4)",95.1,23670,1.00,Both boundaries detected,Successful segmentation
+01496_Img_222_2_1.jpg,Yes,Yes,"(250.0, 162.0)",26.0,"(247.0, 166.5)",95.7,26663,1.00,Both boundaries detected,Successful segmentation
+01501_Img_223_2_1.jpg,Yes,Yes,"(226.0, 164.0)",41.0,"(226.2, 170.8)",84.9,17632,0.80,Both boundaries detected,Successful segmentation
+01503_Img_223_2_3.jpg,Yes,Yes,"(264.0, 184.0)",39.0,"(257.9, 191.8)",86.3,18772,0.85,Both boundaries detected,Successful segmentation
+01506_Img_224_2_1.jpg,Yes,Yes,"(234.0, 142.0)",26.0,"(232.6, 157.6)",86.3,21564,0.87,Partially occluded,Partially segmented (eyelid occluded)
+01511_Img_225_2_1.jpg,Yes,Yes,"(216.0, 166.0)",29.0,"(216.4, 172.0)",87.5,21457,1.00,Both boundaries detected,Successful segmentation
+01514_Img_225_2_4.jpg,Yes,Yes,"(190.0, 170.0)",30.0,"(190.6, 178.9)",88.8,21937,1.00,Both boundaries detected,Successful segmentation
+01516_Img_226_2_1.jpg,Yes,Yes,"(210.0, 156.0)",30.0,"(207.7, 157.7)",90.0,22648,1.00,Both boundaries detected,Successful segmentation
+01521_Img_228_2_1.jpg,Yes,Yes,"(254.0, 160.0)",26.0,"(247.7, 173.3)",88.6,22744,0.88,Both boundaries detected,Successful segmentation
+01522_Img_228_2_2.jpg,Yes,Yes,"(258.0, 158.0)",28.0,"(251.7, 164.5)",91.3,23860,0.94,Both boundaries detected,Successful segmentation
+01526_Img_229_2_1.jpg,Yes,Yes,"(226.0, 144.0)",26.0,"(226.5, 153.4)",87.6,22078,0.91,Both boundaries detected,Successful segmentation
+01531_Img_23_2_1.jpg,Yes,Yes,"(229.0, 157.0)",22.0,"(226.1, 158.4)",88.7,23200,1.00,Both boundaries detected,Successful segmentation
+01532_Img_23_2_2.jpg,Yes,Yes,"(224.0, 152.0)",27.0,"(222.0, 152.6)",85.9,20879,1.00,Both boundaries detected,Successful segmentation
+01535_Img_23_2_5.jpg,Yes,Yes,"(238.0, 132.0)",23.0,"(232.2, 136.5)",89.1,23344,1.00,Both boundaries detected,Successful segmentation
+01536_Img_233_2_1.jpg,Yes,Yes,"(241.0, 155.0)",25.0,"(237.7, 156.5)",90.7,23898,1.00,Both boundaries detected,Successful segmentation
+01541_Img_234_2_1.jpg,Yes,Yes,"(250.0, 190.0)",32.0,"(246.3, 190.0)",86.3,20189,1.00,Both boundaries detected,Successful segmentation
+01544_Img_234_2_4.jpg,Yes,Yes,"(250.0, 196.0)",24.0,"(245.5, 208.4)",83.3,20197,0.96,Both boundaries detected,Successful segmentation
+01545_Img_234_2_5.jpg,Yes,Yes,"(256.0, 164.0)",26.0,"(250.7, 175.9)",84.0,20198,0.95,Both boundaries detected,Successful segmentation
+01546_Img_235_2_1.jpg,Yes,Yes,"(232.0, 148.0)",30.0,"(229.5, 157.6)",90.5,23063,0.96,Both boundaries detected,Successful segmentation
+01551_Img_236_2_1.jpg,Yes,Yes,"(240.0, 174.0)",28.0,"(237.9, 191.2)",86.1,21204,0.85,Both boundaries detected,Successful segmentation
+01556_Img_237_2_1.jpg,Yes,Yes,"(242.0, 162.0)",34.0,"(239.8, 166.2)",92.7,23462,0.99,Both boundaries detected,Successful segmentation
+01561_Img_238_2_1.jpg,Yes,Yes,"(235.0, 155.0)",19.0,"(230.2, 166.9)",84.0,21302,0.90,Partially occluded,Partially segmented (eyelid occluded)
+01562_Img_238_2_2.jpg,Yes,Yes,"(220.0, 168.0)",41.0,"(215.1, 191.1)",86.5,18497,0.92,Partially occluded,Partially segmented (eyelid occluded)
+01564_Img_238_2_4.jpg,Yes,Yes,"(206.0, 150.0)",20.0,"(201.5, 165.4)",83.5,20863,0.92,Both boundaries detected,Successful segmentation
+01568_Img_239_2_3.jpg,Yes,Yes,"(233.0, 173.0)",27.0,"(232.8, 173.6)",95.0,26064,1.00,Both boundaries detected,Successful segmentation
+01571_Img_24_2_1.jpg,Yes,Yes,"(254.0, 150.0)",24.0,"(251.8, 154.1)",85.1,21007,1.00,Both boundaries detected,Successful segmentation
+01576_Img_240_2_1.jpg,Yes,Yes,"(250.0, 146.0)",21.0,"(246.0, 152.2)",93.0,25851,1.00,Both boundaries detected,Successful segmentation
+01581_Img_242_2_1.jpg,Yes,Yes,"(256.0, 152.0)",22.0,"(251.2, 158.3)",94.8,26734,1.00,Both boundaries detected,Successful segmentation
+01583_Img_242_2_3.jpg,Yes,Yes,"(256.0, 154.0)",24.0,"(253.8, 161.6)",94.1,26030,1.00,Both boundaries detected,Successful segmentation
+01586_Img_243_2_1.jpg,Yes,Yes,"(238.0, 150.0)",22.0,"(238.3, 156.3)",87.2,22459,0.94,Both boundaries detected,Successful segmentation
+01596_Img_245_2_1.jpg,Yes,Yes,"(236.0, 162.0)",23.0,"(236.5, 168.0)",74.7,15942,0.93,Both boundaries detected,Successful segmentation
+01597_Img_245_2_2.jpg,Yes,Yes,"(246.0, 176.0)",24.0,"(245.4, 185.5)",74.9,15967,0.94,Both boundaries detected,Successful segmentation
+01598_Img_245_2_3.jpg,Yes,Yes,"(248.0, 182.0)",25.0,"(248.0, 191.2)",72.9,14942,0.89,Both boundaries detected,Successful segmentation
+01600_Img_245_2_5.jpg,Yes,Yes,"(276.0, 178.0)",25.0,"(273.8, 185.5)",75.0,15872,0.94,Both boundaries detected,Successful segmentation
+01601_Img_246_2_1.jpg,Yes,Yes,"(240.0, 152.0)",25.0,"(235.3, 156.8)",90.2,23648,1.00,Both boundaries detected,Successful segmentation
+01606_Img_25_2_1.jpg,Yes,Yes,"(244.0, 154.0)",26.0,"(241.4, 149.1)",87.6,22054,0.97,Both boundaries detected,Successful segmentation
+01611_Img_26_2_1.jpg,Yes,Yes,"(252.0, 158.0)",27.0,"(250.5, 166.5)",90.5,23543,0.98,Both boundaries detected,Successful segmentation
+01614_Img_26_2_4.jpg,Yes,Yes,"(228.0, 152.0)",29.0,"(226.6, 156.8)",89.5,22562,1.00,Both boundaries detected,Successful segmentation
+01616_Img_27_2_1.jpg,Yes,Yes,"(239.0, 143.0)",28.0,"(241.2, 166.8)",79.1,17607,0.75,Partially occluded,Partially segmented (eyelid occluded)
+01621_Img_28_2_1.jpg,Yes,Yes,"(273.0, 177.0)",35.0,"(274.6, 177.0)",79.8,16157,1.00,Both boundaries detected,Successful segmentation
+01626_Img_29_2_1.jpg,Yes,Yes,"(248.0, 158.0)",20.0,"(243.4, 165.2)",92.1,25421,1.00,Both boundaries detected,Successful segmentation
+01631_Img_3_2_1.jpg,Yes,Yes,"(267.0, 157.0)",23.0,"(263.9, 160.6)",93.6,25855,1.00,Both boundaries detected,Successful segmentation
+01636_Img_31_2_1.jpg,Yes,Yes,"(260.0, 166.0)",27.0,"(255.6, 168.2)",83.8,19891,0.94,Both boundaries detected,Successful segmentation
+01641_Img_32_2_1.jpg,Yes,Yes,"(254.0, 140.0)",33.0,"(256.5, 149.7)",91.7,23055,0.94,Both boundaries detected,Successful segmentation
+01646_Img_34_2_1.jpg,Yes,Yes,"(246.0, 160.0)",26.0,"(243.1, 163.6)",87.8,22112,1.00,Both boundaries detected,Successful segmentation
+01651_Img_39_2_1.jpg,Yes,Yes,"(250.0, 162.0)",38.0,"(246.9, 164.5)",94.2,23376,1.00,Both boundaries detected,Successful segmentation
+01656_Img_4_2_1.jpg,Yes,Yes,"(264.0, 160.0)",26.0,"(261.2, 167.9)",89.8,23341,0.99,Both boundaries detected,Successful segmentation
+01661_Img_40_2_1.jpg,Yes,Yes,"(228.0, 170.0)",29.0,"(225.5, 168.8)",89.2,22401,1.00,Both boundaries detected,Successful segmentation
+01663_Img_40_2_3.jpg,Yes,Yes,"(241.0, 201.0)",18.0,"(235.1, 223.7)",51.5,8199,0.65,Partially occluded,Partially segmented (eyelid occluded)
+01664_Img_40_2_4.jpg,Yes,Yes,"(237.0, 167.0)",28.0,"(233.0, 167.9)",87.5,21619,1.00,Both boundaries detected,Successful segmentation
+01666_Img_41_2_1.jpg,Yes,Yes,"(250.0, 188.0)",20.0,"(242.5, 209.9)",75.0,16838,0.70,Partially occluded,Partially segmented (eyelid occluded)
+01671_Img_43_2_1.jpg,Yes,Yes,"(244.0, 152.0)",34.0,"(241.3, 157.2)",92.3,23168,1.00,Both boundaries detected,Successful segmentation
+01673_Img_43_2_3.jpg,Yes,Yes,"(254.0, 148.0)",34.0,"(253.5, 153.1)",91.6,22802,0.98,Both boundaries detected,Successful segmentation
+01676_Img_44_2_1.jpg,Yes,Yes,"(238.0, 164.0)",21.0,"(235.4, 164.7)",95.8,27451,1.00,Both boundaries detected,Successful segmentation
+01681_Img_45_2_1.jpg,Yes,Yes,"(234.0, 156.0)",29.0,"(230.8, 165.1)",82.9,19016,1.00,Both boundaries detected,Successful segmentation
+01682_Img_45_2_2.jpg,Yes,Yes,"(414.0, 185.0)",22.0,"(414.2, 194.5)",37.8,3786,0.88,Partially occluded,Partially segmented (eyelid occluded)
+01683_Img_45_2_3.jpg,Yes,Yes,"(248.0, 152.0)",29.0,"(245.2, 161.4)",82.9,19098,0.99,Both boundaries detected,Successful segmentation
+01686_Img_46_2_1.jpg,Yes,Yes,"(250.0, 162.0)",27.0,"(248.4, 167.0)",91.2,23881,1.00,Both boundaries detected,Successful segmentation
+01687_Img_46_2_2.jpg,Yes,Yes,"(252.0, 212.0)",29.0,"(249.1, 218.4)",91.5,23747,1.00,Both boundaries detected,Successful segmentation
+01688_Img_46_2_3.jpg,Yes,Yes,"(248.0, 148.0)",30.0,"(246.2, 155.8)",92.0,23802,1.00,Both boundaries detected,Successful segmentation
+01691_Img_49_2_1.jpg,Yes,Yes,"(260.0, 162.0)",22.0,"(250.4, 162.2)",92.2,25200,0.96,Both boundaries detected,Successful segmentation
+01696_Img_5_2_1.jpg,Yes,Yes,"(237.0, 159.0)",27.0,"(233.3, 158.4)",86.7,21319,1.00,Both boundaries detected,Successful segmentation
+01701_Img_50_2_1.jpg,Yes,Yes,"(281.0, 175.0)",20.0,"(275.3, 168.8)",87.2,22699,0.98,Both boundaries detected,Successful segmentation
+01706_Img_51_2_1.jpg,Yes,Yes,"(264.0, 158.0)",37.0,"(262.6, 160.4)",89.9,21171,0.96,Both boundaries detected,Successful segmentation
+01711_Img_52_2_1.jpg,Yes,Yes,"(227.0, 153.0)",30.0,"(223.2, 161.7)",91.3,23403,0.94,Both boundaries detected,Successful segmentation
+01716_Img_54_2_1.jpg,Yes,Yes,"(258.0, 130.0)",28.0,"(255.2, 149.8)",80.1,18083,0.83,Partially occluded,Partially segmented (eyelid occluded)
+01717_Img_54_2_2.jpg,Yes,Yes,"(250.0, 118.0)",23.0,"(242.2, 137.2)",84.8,21187,0.83,Both boundaries detected,Successful segmentation
+01719_Img_54_2_4.jpg,Yes,Yes,"(242.0, 128.0)",26.0,"(233.2, 145.8)",90.8,23865,0.93,Both boundaries detected,Successful segmentation
+01720_Img_54_2_5.jpg,Yes,Yes,"(234.0, 132.0)",27.0,"(233.3, 133.8)",90.4,23399,1.00,Both boundaries detected,Successful segmentation
+01721_Img_55_2_1.jpg,Yes,Yes,"(166.0, 172.0)",13.0,"(170.3, 187.7)",59.3,10829,0.68,Uncertain detection,Uncertain segmentation
+01726_Img_56_2_1.jpg,Yes,Yes,"(248.0, 170.0)",26.0,"(244.8, 176.4)",90.6,23684,1.00,Both boundaries detected,Successful segmentation
+01731_Img_57_2_1.jpg,Yes,Yes,"(252.0, 164.0)",20.0,"(252.9, 169.9)",85.9,21933,0.99,Both boundaries detected,Successful segmentation
+01734_Img_57_2_4.jpg,Yes,Yes,"(237.0, 169.0)",20.0,"(235.6, 178.9)",79.8,18922,0.84,Both boundaries detected,Successful segmentation
+01736_Img_58_2_1.jpg,Yes,Yes,"(266.0, 172.0)",20.0,"(262.8, 181.0)",90.1,24400,0.97,Both boundaries detected,Successful segmentation
+01739_Img_58_2_4.jpg,Yes,Yes,"(284.0, 186.0)",25.0,"(280.8, 197.2)",90.3,23818,0.96,Both boundaries detected,Successful segmentation
+01741_Img_59_2_1.jpg,Yes,Yes,"(260.0, 168.0)",31.0,"(256.2, 176.1)",98.1,27223,1.00,Both boundaries detected,Successful segmentation
+01746_Img_6_2_1.jpg,Yes,Yes,"(236.0, 156.0)",20.0,"(233.2, 173.1)",84.5,21471,0.87,Partially occluded,Partially segmented (eyelid occluded)
+01747_Img_6_2_2.jpg,Yes,Yes,"(240.0, 184.0)",21.0,"(242.7, 208.2)",80.4,19495,0.80,Partially occluded,Partially segmented (eyelid occluded)
+01749_Img_6_2_4.jpg,Yes,Yes,"(240.0, 140.0)",20.0,"(240.2, 160.7)",82.3,20283,0.86,Partially occluded,Partially segmented (eyelid occluded)
+01751_Img_60_2_1.jpg,Yes,Yes,"(240.0, 164.0)",37.0,"(246.3, 171.8)",79.8,15734,0.99,Both boundaries detected,Successful segmentation
+01753_Img_60_2_3.jpg,Yes,Yes,"(230.0, 134.0)",36.0,"(235.3, 145.1)",84.1,18327,0.84,Both boundaries detected,Successful segmentation
+01756_Img_61_2_1.jpg,Yes,Yes,"(244.0, 170.0)",26.0,"(242.8, 176.6)",94.8,26190,1.00,Both boundaries detected,Successful segmentation
+01761_Img_62_2_1.jpg,Yes,Yes,"(248.0, 168.0)",26.0,"(245.4, 172.3)",78.8,17408,1.00,Both boundaries detected,Successful segmentation
+01766_Img_63_2_1.jpg,Yes,Yes,"(216.0, 144.0)",25.0,"(219.5, 172.2)",72.5,15946,0.76,Partially occluded,Partially segmented (eyelid occluded)
+01767_Img_63_2_2.jpg,Yes,Yes,"(214.0, 132.0)",26.0,"(209.6, 134.2)",93.4,25287,1.00,Both boundaries detected,Successful segmentation
+01771_Img_66_2_1.jpg,Yes,Yes,"(230.0, 148.0)",20.0,"(226.9, 163.5)",80.6,19438,0.86,Partially occluded,Partially segmented (eyelid occluded)
+01776_Img_68_2_1.jpg,Yes,Yes,"(267.0, 163.0)",22.0,"(263.9, 166.3)",89.0,23404,1.00,Both boundaries detected,Successful segmentation
+01778_Img_68_2_3.jpg,Yes,Yes,"(257.0, 181.0)",21.0,"(254.1, 185.6)",90.0,24138,1.00,Both boundaries detected,Successful segmentation
+01781_Img_7_2_1.jpg,Yes,Yes,"(250.0, 164.0)",33.0,"(248.2, 165.1)",83.6,18659,0.96,Both boundaries detected,Successful segmentation
+01783_Img_7_2_3.jpg,Yes,Yes,"(261.0, 171.0)",17.0,"(261.0, 200.5)",60.0,11289,0.66,Partially occluded,Partially segmented (eyelid occluded)
+01784_Img_7_2_4.jpg,Yes,Yes,"(266.0, 164.0)",35.0,"(268.5, 164.2)",82.9,17810,0.96,Both boundaries detected,Successful segmentation
+01786_Img_71_2_1.jpg,Yes,Yes,"(236.0, 164.0)",28.0,"(232.3, 170.3)",82.9,19278,0.84,Both boundaries detected,Successful segmentation
+01787_Img_71_2_2.jpg,Yes,Yes,"(237.0, 165.0)",31.0,"(233.9, 165.0)",78.9,16599,0.99,Both boundaries detected,Successful segmentation
+01790_Img_71_2_5.jpg,Yes,Yes,"(242.0, 170.0)",19.0,"(234.4, 171.4)",83.1,20576,0.95,Both boundaries detected,Successful segmentation
+01791_Img_73_2_1.jpg,Yes,Yes,"(256.0, 158.0)",21.0,"(256.3, 177.4)",53.4,8814,0.59,Partially occluded,Partially segmented (eyelid occluded)
+01792_Img_73_2_2.jpg,Yes,Yes,"(250.0, 152.0)",25.0,"(246.9, 160.2)",90.2,23645,1.00,Both boundaries detected,Successful segmentation
+01796_Img_74_2_1.jpg,Yes,Yes,"(249.0, 163.0)",21.0,"(244.4, 169.1)",91.6,24959,1.00,Both boundaries detected,Successful segmentation
+01800_Img_74_2_5.jpg,Yes,Yes,"(273.0, 143.0)",15.0,"(276.4, 144.9)",34.4,3016,0.89,Both boundaries detected,Successful segmentation
+01801_Img_75_2_1.jpg,Yes,Yes,"(228.0, 162.0)",20.0,"(224.1, 171.7)",86.2,22156,1.00,Both boundaries detected,Successful segmentation
+01803_Img_75_2_3.jpg,Yes,Yes,"(226.0, 164.0)",20.0,"(221.7, 185.5)",76.4,17511,0.83,Partially occluded,Partially segmented (eyelid occluded)
+01804_Img_75_2_4.jpg,Yes,Yes,"(224.0, 166.0)",20.0,"(220.4, 171.5)",87.6,22867,1.00,Both boundaries detected,Successful segmentation
+01805_Img_75_2_5.jpg,Yes,Yes,"(216.0, 170.0)",20.0,"(209.2, 176.2)",88.5,23356,1.00,Both boundaries detected,Successful segmentation
+01806_Img_76_2_1.jpg,Yes,Yes,"(220.0, 176.0)",30.0,"(217.0, 176.7)",92.1,23856,1.00,Both boundaries detected,Successful segmentation
+01811_Img_77_2_1.jpg,Yes,Yes,"(246.0, 148.0)",29.0,"(244.3, 155.8)",90.7,23330,0.93,Both boundaries detected,Successful segmentation
+01812_Img_77_2_2.jpg,Yes,Yes,"(264.0, 128.0)",30.0,"(259.7, 137.6)",86.9,21043,0.94,Both boundaries detected,Successful segmentation
+01813_Img_77_2_3.jpg,Yes,Yes,"(276.0, 104.0)",30.0,"(271.0, 114.1)",88.9,22172,0.89,Partially occluded,Partially segmented (eyelid occluded)
+01814_Img_77_2_4.jpg,Yes,Yes,"(252.0, 140.0)",28.0,"(248.4, 148.1)",90.8,23579,0.93,Both boundaries detected,Successful segmentation
+01815_Img_77_2_5.jpg,Yes,Yes,"(256.0, 120.0)",27.0,"(253.9, 128.5)",90.7,23702,0.95,Both boundaries detected,Successful segmentation
+01816_Img_78_2_1.jpg,Yes,Yes,"(255.0, 165.0)",21.0,"(252.6, 171.4)",77.2,17645,0.86,Both boundaries detected,Successful segmentation
+01821_Img_79_2_1.jpg,Yes,Yes,"(254.0, 158.0)",23.0,"(251.2, 178.7)",76.6,17327,0.72,Partially occluded,Partially segmented (eyelid occluded)
+01822_Img_79_2_2.jpg,Yes,Yes,"(232.0, 128.0)",27.0,"(227.9, 130.9)",91.0,23772,1.00,Both boundaries detected,Successful segmentation
+01826_Img_8_2_1.jpg,Yes,Yes,"(244.0, 172.0)",31.0,"(241.4, 172.8)",98.2,27281,1.00,Both boundaries detected,Successful segmentation
+01828_Img_8_2_3.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+01829_Img_8_2_4.jpg,Yes,Yes,"(255.0, 149.0)",30.0,"(253.4, 148.8)",96.9,26684,1.00,Both boundaries detected,Successful segmentation
+01831_Img_81_2_1.jpg,Yes,Yes,"(232.0, 160.0)",24.0,"(225.3, 172.8)",83.3,20170,0.92,Both boundaries detected,Successful segmentation
+01836_Img_83_2_1.jpg,Yes,Yes,"(255.0, 161.0)",32.0,"(254.2, 170.5)",97.0,26355,1.00,Both boundaries detected,Successful segmentation
+01837_Img_83_2_2.jpg,No,No,N/A,N/A,N/A,N/A,0,0.00,No reliable detection,No reliable detection (closed eye)
+01838_Img_83_2_3.jpg,Yes,Yes,"(255.0, 161.0)",30.0,"(253.5, 170.4)",96.9,26700,1.00,Both boundaries detected,Successful segmentation
+01841_Img_84_2_1.jpg,Yes,Yes,"(268.0, 180.0)",33.0,"(265.2, 197.2)",89.3,21726,0.89,Both boundaries detected,Successful segmentation
+01845_Img_84_2_5.jpg,Yes,Yes,"(304.0, 136.0)",30.0,"(300.0, 138.7)",91.3,23442,0.94,Both boundaries detected,Successful segmentation
+01846_Img_85_2_1.jpg,Yes,Yes,"(247.0, 157.0)",27.0,"(243.6, 162.4)",94.3,25643,1.00,Both boundaries detected,Successful segmentation
+01850_Img_85_2_5.jpg,Yes,Yes,"(250.0, 148.0)",28.0,"(246.8, 149.3)",94.7,25703,1.00,Both boundaries detected,Successful segmentation
+01851_Img_86_2_1.jpg,Yes,Yes,"(250.0, 144.0)",29.0,"(249.3, 147.0)",86.4,20929,0.92,Both boundaries detected,Successful segmentation
+01856_Img_92_2_1.jpg,Yes,Yes,"(232.0, 160.0)",25.0,"(230.2, 163.0)",95.6,26751,1.00,Both boundaries detected,Successful segmentation
+01861_Img_94_2_1.jpg,Yes,Yes,"(270.0, 156.0)",23.0,"(265.3, 155.8)",94.1,26164,1.00,Both boundaries detected,Successful segmentation
+01866_Img_95_2_1.jpg,Yes,Yes,"(230.0, 148.0)",20.0,"(226.4, 154.8)",92.3,25555,1.00,Both boundaries detected,Successful segmentation
+01871_Img_96_2_1.jpg,Yes,Yes,"(238.0, 158.0)",29.0,"(238.6, 166.5)",86.9,21217,1.00,Both boundaries detected,Successful segmentation
