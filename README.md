@@ -101,6 +101,48 @@ The evaluation pipeline generates:
 
 Implemented MATLAB-based iris and pupil segmentation and quantitative evaluation pipeline.
 
+ 
+
+## Dataset and Ground Truth
+
+The project was developed and tested on visible-light RGB eye images. (source: CASIA Iris interval)
+
+The segmentation pipeline processes eye images to identify the pupil and iris boundaries while accounting for reflections, irregular boundary shapes and eyelid occlusions.
+
+For quantitative pupil segmentation evaluation, instructor-provided ground-truth pupil masks are used as reference annotations. Predicted pupil masks are extracted from the generated iris masks and compared against these annotations.
+
+
+## Sample Results
+
+The repository includes sample segmentation collages demonstrating the output of the proposed image-processing pipeline.
+
+Each result illustrates the detected iris and pupil boundaries and the segmentation output.
+
+These examples are intended to demonstrate the pipeline's behaviour across different eye images. They should not be interpreted as a complete quantitative performance evaluation.
+
+## Limitations
+
+- Segmentation performance may vary with illumination, reflections and image quality.
+- Eyelid and eyelash occlusions can make parts of the iris boundary difficult to estimate.
+- The current implementation uses classical image-processing techniques rather than a trained segmentation model.
+- Quantitative pupil evaluation depends on the availability and quality of ground-truth annotations.
+
+## Reproducibility
+
+To reproduce the results:
+
+1. Clone or download this repository.
+2. Open the MATLAB scripts.
+3. Configure the input image, generated-mask, ground-truth and output directory paths.
+4. Run the segmentation pipeline.
+5. Run the evaluation script to generate quantitative metrics and comparison collages.
+
+Ensure MATLAB and the Image Processing Toolbox are installed before execution.
+
+## Author's Note
+
+This project explores classical computer vision techniques for automated iris and pupil segmentation, with an emphasis on image-driven boundary detection, occlusion handling and quantitative evaluation.
+
 ## Future Scope
 
 - Improve segmentation under challenging lighting conditions.
